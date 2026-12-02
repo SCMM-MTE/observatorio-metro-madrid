@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T20:08:10.667Z",
+  "generatedAt": "2026-12-02T04:16:14.132Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-11-27",
-    "contratos": "2017-02-02 a 2026-11-30",
+    "contratos": "2017-02-02 a 2026-12-02",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-11-30T20:08:10.667Z",
+      "checkedAt": "2026-12-02T04:16:14.132Z",
       "ok": true,
-      "partial": false,
-      "message": "17 registros relevantes comprobados",
-      "recordsSeen": 17
+      "partial": true,
+      "message": "3 registros relevantes comprobados; 19 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 3
     },
     "contratos": {
-      "checkedAt": "2026-11-30T20:08:10.667Z",
+      "checkedAt": "2026-12-02T04:16:14.132Z",
       "ok": true,
       "partial": false,
-      "message": "12 registros relevantes comprobados",
-      "recordsSeen": 12
+      "message": "6 registros relevantes comprobados",
+      "recordsSeen": 6
     },
     "empleo": {
-      "checkedAt": "2026-11-30T20:08:10.667Z",
+      "checkedAt": "2026-12-02T04:16:14.132Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,108 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:suministro-herramientas-mano-herramientas-electricas-neumaticas-material",
+      "source": "contratos",
+      "title": "Suministro de herramientas de mano, herramientas eléctricas y neumáticas y material de ferretería para Metro de Madrid, S.A",
+      "summary": "Id licitación: 6012600283;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2468209.59 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600283",
+      "amount": 2468209.59,
+      "deadline": "2026-12-01",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T00:15:07+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-herramientas-mano-herramientas-electricas-neumaticas-material",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600283_ppt_signed.pdf",
+      "firstSeenAt": "2026-11-03T14:58:54.871Z"
+    },
+    {
+      "id": "contratos:servicio-asistencia-tecnica-diseno-desarrollo-sistema-gestion-actividad",
+      "source": "contratos",
+      "title": "Servicio de asistencia técnica para el diseño y desarrollo de un sistema de gestión de la actividad de mantenimiento de la señalización ferroviaria",
+      "summary": "Id licitación: 6012600288;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 96000.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600288",
+      "amount": 96000,
+      "deadline": "2026-12-01",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T00:15:07+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-asistencia-tecnica-diseno-desarrollo-sistema-gestion-actividad",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600288_ppt_signed.pdf",
+      "firstSeenAt": "2026-12-02T04:16:14.132Z"
+    },
+    {
+      "id": "contratos:acuerdo-marco-suministro-rodamientos-mantenimiento-instalaciones-material-movil-0",
+      "source": "contratos",
+      "title": "Acuerdo marco para el suministro de rodamientos para el mantenimiento de las instalaciones y el material móvil de Metro Madrid",
+      "summary": "Id licitación: 6012600304;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 4740000.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "En plazo",
+      "status": "En plazo",
+      "expediente": "6012600304",
+      "amount": 4740000,
+      "deadline": "2027-01-12",
+      "publishedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T14:28:51+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-suministro-rodamientos-mantenimiento-instalaciones-material-movil-0",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600304_ppt_signed.pdf",
+      "firstSeenAt": "2026-12-02T04:16:14.132Z"
+    },
+    {
+      "id": "contratos:obras-implantacion-escaleras-mecanicas-estaciones-prosperidad-linea-4-estrella",
+      "source": "contratos",
+      "title": "Obras de implantación de escaleras mecánicas en las estaciones de Prosperidad (línea 4), Estrella (línea 9) y San Blas (línea 7) de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012400363",
+      "publishedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T13:36:13+02:00",
+      "deadline": "2024-11-05",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-implantacion-escaleras-mecanicas-estaciones-prosperidad-linea-4-estrella",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012400363;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2979547.85 EUR;",
+      "amount": 2979547.85,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-10/6012400363_documento_ref._confidencialidad.pdf"
+    },
+    {
+      "id": "contratos:gestion-servicio-seis-puntos-servicio-biblioteca-metro-madrid-bibliometro-0",
+      "source": "contratos",
+      "title": "Gestión del servicio de seis puntos de servicio de biblioteca en el Metro de Madrid (Bibliometro)",
+      "summary": "Id licitación: C-332B/007-26 (A/SER-015143/2026);Órgano de Contratación: Consejería de Cultura, Turismo y Deporte;Importe: 1960254.69 EUR;",
+      "issuer": "Consejería de Cultura, Turismo y Deporte",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "C-332B/007-26 (A/SER-015143/2026)",
+      "amount": 1960254.69,
+      "deadline": "2026-11-20",
+      "publishedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T12:32:37+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/gestion-servicio-seis-puntos-servicio-biblioteca-metro-madrid-bibliometro-0",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/008_ppt_bibliometro_6_modulos.pdf",
+      "firstSeenAt": "2026-10-29T14:06:35.948Z"
+    },
+    {
+      "id": "contratos:servicio-reparacion-tarjetas-sdpi-distintas-series-metro-madrid",
+      "source": "contratos",
+      "title": "Servicio de reparación de las tarjetas SDPI de las distintas series de Metro de Madrid",
+      "summary": "Id licitación: 6012600252;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 139200.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600252",
+      "amount": 139200,
+      "deadline": "2026-10-23",
+      "publishedAt": "2026-12-01",
+      "updatedAt": "2026-12-01T12:26:13+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-reparacion-tarjetas-sdpi-distintas-series-metro-madrid",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600252_referencia_al_ppt_signed.pdf",
+      "firstSeenAt": "2026-09-30T11:20:18.593Z"
+    },
     {
       "id": "contratos:servicio-redaccion-proyecto-construccion-nueva-estacion-linea-9-metro-desarrollos",
       "source": "contratos",
@@ -80,23 +182,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-modernizacion-actualizacion-mesa-baja-bogies-cuatro-vientos",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600275_ppt_signed.pdf",
       "firstSeenAt": "2026-11-17T16:49:41.835Z"
-    },
-    {
-      "id": "contratos:servicio-reparacion-tarjetas-sdpi-distintas-series-metro-madrid",
-      "source": "contratos",
-      "title": "Servicio de reparación de las tarjetas SDPI de las distintas series de Metro de Madrid",
-      "summary": "Id licitación: 6012600252;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 139200.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600252",
-      "amount": 139200,
-      "deadline": "2026-10-23",
-      "publishedAt": "2026-11-30",
-      "updatedAt": "2026-11-30T12:58:25+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-reparacion-tarjetas-sdpi-distintas-series-metro-madrid",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600252_referencia_al_ppt_signed.pdf",
-      "firstSeenAt": "2026-09-30T11:20:18.593Z"
     },
     {
       "id": "contratos:suministro-repuestos-exclusivos-proveedor-sepsamedha-mantenimiento-material-0",
@@ -508,23 +593,6 @@
       "summary": "Id licitación: 6012600122;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 22255773.74 EUR;",
       "amount": 22255773.74,
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-05/6012600122_referencia_al_ppt_signed.pdf"
-    },
-    {
-      "id": "contratos:gestion-servicio-seis-puntos-servicio-biblioteca-metro-madrid-bibliometro-0",
-      "source": "contratos",
-      "title": "Gestión del servicio de seis puntos de servicio de biblioteca en el Metro de Madrid (Bibliometro)",
-      "summary": "Id licitación: C-332B/007-26 (A/SER-015143/2026);Órgano de Contratación: Consejería de Cultura, Turismo y Deporte;Importe: 1960254.69 EUR;",
-      "issuer": "Consejería de Cultura, Turismo y Deporte",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "C-332B/007-26 (A/SER-015143/2026)",
-      "amount": 1960254.69,
-      "deadline": "2026-11-20",
-      "publishedAt": "2026-11-26",
-      "updatedAt": "2026-11-26T14:02:47+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/gestion-servicio-seis-puntos-servicio-biblioteca-metro-madrid-bibliometro-0",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/008_ppt_bibliometro_6_modulos.pdf",
-      "firstSeenAt": "2026-10-29T14:06:35.948Z"
     },
     {
       "id": "contratos:servicio-soporte-tecnico-mantenimiento-infraestructura-hewlett-packard-0",
@@ -2043,23 +2111,6 @@
       "firstSeenAt": "2026-10-09T06:38:52.473Z"
     },
     {
-      "id": "contratos:suministro-herramientas-mano-herramientas-electricas-neumaticas-material",
-      "source": "contratos",
-      "title": "Suministro de herramientas de mano, herramientas eléctricas y neumáticas y material de ferretería para Metro de Madrid, S.A",
-      "summary": "Id licitación: 6012600283;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2468209.59 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "En plazo",
-      "status": "En plazo",
-      "expediente": "6012600283",
-      "amount": 2468209.59,
-      "deadline": "2026-12-01",
-      "publishedAt": "2026-11-03",
-      "updatedAt": "2026-11-03T13:17:09+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-herramientas-mano-herramientas-electricas-neumaticas-material",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600283_ppt_signed.pdf",
-      "firstSeenAt": "2026-11-03T14:58:54.871Z"
-    },
-    {
       "id": "contratos:suministro-aceites-grasas-utilizados-mantenimiento-diversos-equipos-instalados-3",
       "source": "contratos",
       "title": "Suministro de aceites y grasas utilizados en el mantenimiento de diversos equipos instalados en el material móvil de Metro de Madrid",
@@ -2224,23 +2275,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-escaneres-rx-arco-detector-metales-cpd-global",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600201_ppt.pdf",
       "firstSeenAt": "2026-10-09T06:38:52.473Z"
-    },
-    {
-      "id": "contratos:obras-implantacion-escaleras-mecanicas-estaciones-prosperidad-linea-4-estrella",
-      "source": "contratos",
-      "title": "Obras de implantación de escaleras mecánicas en las estaciones de Prosperidad (línea 4), Estrella (línea 9) y San Blas (línea 7) de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012400363",
-      "publishedAt": "2026-10-28",
-      "updatedAt": "2026-10-28T10:34:31+02:00",
-      "deadline": "2024-11-05",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-implantacion-escaleras-mecanicas-estaciones-prosperidad-linea-4-estrella",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012400363;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2979547.85 EUR;",
-      "amount": 2979547.85,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-10/6012400363_documento_ref._confidencialidad.pdf"
     },
     {
       "id": "contratos:servicio-reparacion-equipos-megafonia-fabricante-optimus",
