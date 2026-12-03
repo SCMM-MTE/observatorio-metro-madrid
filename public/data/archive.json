@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T04:16:14.132Z",
+  "generatedAt": "2026-12-03T08:54:32.916Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-11-27",
     "contratos": "2017-02-02 a 2026-12-02",
@@ -8,21 +8,21 @@
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-02T04:16:14.132Z",
+      "checkedAt": "2026-12-03T08:54:32.916Z",
       "ok": true,
       "partial": true,
-      "message": "3 registros relevantes comprobados; 19 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 3
+      "message": "Consulta parcial sin registros; 18 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 0
     },
     "contratos": {
-      "checkedAt": "2026-12-02T04:16:14.132Z",
+      "checkedAt": "2026-12-03T08:54:32.916Z",
       "ok": true,
       "partial": false,
-      "message": "6 registros relevantes comprobados",
-      "recordsSeen": 6
+      "message": "7 registros relevantes comprobados",
+      "recordsSeen": 7
     },
     "empleo": {
-      "checkedAt": "2026-12-02T04:16:14.132Z",
+      "checkedAt": "2026-12-03T08:54:32.916Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,123 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:servicio-mantenimiento-red-comunicaciones-capa-core-data-centers-0",
+      "source": "contratos",
+      "title": "Servicio de mantenimiento de la red de comunicaciones Capa Core y Data Centers",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012100357",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T14:18:17+02:00",
+      "deadline": "2022-01-28",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-red-comunicaciones-capa-core-data-centers-0",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012100357;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2750000.00 EUR;Estado: 3Cerrada",
+      "amount": 2750000,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2021-12/6012100357_referencia_al_pliego_de_prescripciones_tecnicas_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-proyecto-despliegue-asistente-operativo-lar-fase-1",
+      "source": "contratos",
+      "title": "Servicio de proyecto para el despliegue del asistente operativo Lar – fase 1",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600217",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T13:33:04+02:00",
+      "deadline": "2026-09-21",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-proyecto-despliegue-asistente-operativo-lar-fase-1",
+      "firstSeenAt": "2026-08-11T10:29:06.918Z",
+      "summary": "Id licitación: 6012600217;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2818025.51 EUR;",
+      "amount": 2818025.51,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600217_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:suministro-servicio-instalacion-renovacion-ipc-industrial-pc-enclavamientos",
+      "source": "contratos",
+      "title": "Suministro y servicio de instalación para la renovación de los IPC (Industrial P.C.) de enclavamientos de señalización ferroviaria de tecnología Thales de Hitachi para Metro de Madrid",
+      "summary": "Id licitación: 6012600133;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 128212.44 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Adjudicada",
+      "status": "Adjudicada",
+      "expediente": "6012600133",
+      "amount": 128212.44,
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T13:23:45+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-servicio-instalacion-renovacion-ipc-industrial-pc-enclavamientos",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600133_referencia_al_pliego_de_prescripciones_tecnicas_signed.pdf",
+      "firstSeenAt": "2026-12-03T08:54:32.916Z"
+    },
+    {
+      "id": "contratos:obra-actualizacion-sistema-senalizacion-cbtc-automatizacion-deposito-laguna-linea",
+      "source": "contratos",
+      "title": "Obra de actualización del sistema de señalización CBTC, para la automatización del depósito de laguna en la Línea 6 de Metro de Madrid",
+      "summary": "Id licitación: 6012600104;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 18996308.10 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600104",
+      "amount": 18996308.1,
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T13:15:58+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obra-actualizacion-sistema-senalizacion-cbtc-automatizacion-deposito-laguna-linea",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600104_ref_al_ppt.pdf",
+      "firstSeenAt": "2026-12-03T08:54:32.916Z"
+    },
+    {
+      "id": "contratos:suministro-soporte-mantenimiento-cancelas-sistemas-apertura-asistida-puertas",
+      "source": "contratos",
+      "title": "Suministro para el soporte al mantenimiento de cancelas y sistemas de apertura asistida de puertas",
+      "summary": "Id licitación: 6012600180;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 590056.38 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Adjudicada",
+      "status": "Adjudicada",
+      "expediente": "6012600180",
+      "amount": 590056.38,
+      "deadline": "2026-08-18",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T13:12:36+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-soporte-mantenimiento-cancelas-sistemas-apertura-asistida-puertas",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-06/6012600180_pliego_de_prescripciones_tecnicas_signed.pdf",
+      "firstSeenAt": "2026-08-05T07:48:11.952Z"
+    },
+    {
+      "id": "contratos:suministro-mantenimiento-plataforma-tecnologica-ciac-centro-interactivo-atencion-0",
+      "source": "contratos",
+      "title": "Suministro y mantenimiento de la plataforma tecnológica del CIAC (Centro Interactivo de Atención al Cliente)",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600214",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T13:10:08+02:00",
+      "deadline": "2026-09-11",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-mantenimiento-plataforma-tecnologica-ciac-centro-interactivo-atencion-0",
+      "firstSeenAt": "2026-08-07T09:36:46.485Z",
+      "summary": "Id licitación: 6012600214;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 56000.00 EUR;",
+      "amount": 56000,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600214_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-prevencion-control-legionelosis-recintos-dependencias-metro-madrid-1",
+      "source": "contratos",
+      "title": "Servicio de prevención y control de legionelosis en recintos y dependencias de Metro de Madrid",
+      "summary": "Id licitación: 6012600313;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 738038.40 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "En plazo",
+      "status": "En plazo",
+      "expediente": "6012600313",
+      "amount": 738038.4,
+      "deadline": "2027-01-22",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02T13:06:08+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-prevencion-control-legionelosis-recintos-dependencias-metro-madrid-1",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600313_ppt_y_anexo_i_confidencial_signed.pdf",
+      "firstSeenAt": "2026-12-03T08:54:32.916Z"
+    },
     {
       "id": "contratos:suministro-herramientas-mano-herramientas-electricas-neumaticas-material",
       "source": "contratos",
@@ -366,23 +483,6 @@
       "summary": "Id licitación: 6012100233;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2000000.00 EUR;Estado: 3Cerrada",
       "amount": 2000000,
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2021-08/6012100233_referencia_al_ppt_signed_0.pdf"
-    },
-    {
-      "id": "contratos:servicio-mantenimiento-red-comunicaciones-capa-core-data-centers-0",
-      "source": "contratos",
-      "title": "Servicio de mantenimiento de la red de comunicaciones Capa Core y Data Centers",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012100357",
-      "publishedAt": "2026-11-27",
-      "updatedAt": "2026-11-27T14:07:44+02:00",
-      "deadline": "2022-01-28",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-red-comunicaciones-capa-core-data-centers-0",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012100357;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2750000.00 EUR;Estado: 3Cerrada",
-      "amount": 2750000,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2021-12/6012100357_referencia_al_pliego_de_prescripciones_tecnicas_signed.pdf"
     },
     {
       "id": "contratos:suministro-sustitucion-nuevas-baterias-condensadoras-evaporadoras-equipos-aire",
@@ -2629,23 +2729,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600246_pliego_de_prescripciones_tecnicas_signed.pdf"
     },
     {
-      "id": "contratos:suministro-soporte-mantenimiento-cancelas-sistemas-apertura-asistida-puertas",
-      "source": "contratos",
-      "title": "Suministro para el soporte al mantenimiento de cancelas y sistemas de apertura asistida de puertas",
-      "summary": "Id licitación: 6012600180;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 590056.38 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600180",
-      "amount": 590056.38,
-      "deadline": "2026-08-18",
-      "publishedAt": "2026-10-23",
-      "updatedAt": "2026-10-23T09:28:50+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-soporte-mantenimiento-cancelas-sistemas-apertura-asistida-puertas",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-06/6012600180_pliego_de_prescripciones_tecnicas_signed.pdf",
-      "firstSeenAt": "2026-08-05T07:48:11.952Z"
-    },
-    {
       "id": "bocm:bocm-20261023-29",
       "source": "bocm",
       "title": "Formalización contrato – Resolución de 13 de octubre de 2026, de la Secretaría General Técnica de la Consejería de Vivienda, Transportes e Infraestructuras, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del contrato de “Obras de ejecución de instalaciones para la ampliación de la línea 11 de Metro de Madrid. Tramo: Plaza Elíptica-Conde de Casal”",
@@ -2660,23 +2743,6 @@
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ]
-    },
-    {
-      "id": "contratos:suministro-mantenimiento-plataforma-tecnologica-ciac-centro-interactivo-atencion-0",
-      "source": "contratos",
-      "title": "Suministro y mantenimiento de la plataforma tecnológica del CIAC (Centro Interactivo de Atención al Cliente)",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600214",
-      "publishedAt": "2026-10-22",
-      "updatedAt": "2026-10-22T10:29:51+02:00",
-      "deadline": "2026-09-11",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-mantenimiento-plataforma-tecnologica-ciac-centro-interactivo-atencion-0",
-      "firstSeenAt": "2026-08-07T09:36:46.485Z",
-      "summary": "Id licitación: 6012600214;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 56000.00 EUR;",
-      "amount": 56000,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600214_ppt_signed.pdf"
     },
     {
       "id": "bocm:bocm-20261022-23",
@@ -4501,20 +4567,6 @@
       "tags": [
         "I. COMUNIDAD DE MADRID · B) Autoridades y Personal"
       ]
-    },
-    {
-      "id": "contratos:servicio-proyecto-despliegue-asistente-operativo-lar-fase-1",
-      "source": "contratos",
-      "title": "Servicio de proyecto para el despliegue del asistente operativo Lar – fase 1",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Convocatoria anunciada a licitación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600217",
-      "publishedAt": "2026-09-23",
-      "updatedAt": "2026-09-23T11:58:00+02:00",
-      "deadline": "2026-09-21",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-proyecto-despliegue-asistente-operativo-lar-fase-1",
-      "firstSeenAt": "2026-08-11T10:29:06.918Z"
     },
     {
       "id": "contratos:suministro-gasoleo-clase-b-c-recintos-metro-madrid-1",
