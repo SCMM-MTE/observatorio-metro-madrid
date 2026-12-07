@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T01:06:41.886Z",
+  "generatedAt": "2026-12-07T20:41:40.842Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-05",
     "contratos": "2017-02-02 a 2026-12-05",
@@ -8,21 +8,21 @@
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-07T01:06:41.886Z",
+      "checkedAt": "2026-12-07T20:41:40.842Z",
       "ok": true,
-      "partial": true,
-      "message": "24 registros relevantes comprobados; 1 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 24
+      "partial": false,
+      "message": "21 registros relevantes comprobados",
+      "recordsSeen": 21
     },
     "contratos": {
-      "checkedAt": "2026-12-07T01:06:41.886Z",
+      "checkedAt": "2026-12-07T20:41:40.842Z",
       "ok": true,
       "partial": false,
       "message": "13 registros relevantes comprobados",
       "recordsSeen": 13
     },
     "empleo": {
-      "checkedAt": "2026-12-07T01:06:41.886Z",
+      "checkedAt": "2026-12-07T20:41:40.842Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -67,14 +67,14 @@
     {
       "id": "bocm:bocm-20261205-3",
       "source": "bocm",
-      "title": "Convenio – Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023",
-      "summary": "Convenio – Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023",
+      "title": "Convenio– Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023",
+      "summary": "Convenio– Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023",
       "issuer": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
-      "publicationType": "Anuncio oficial",
+      "publicationType": "Convenio",
       "publishedAt": "2026-12-05",
       "url": "https://www.bocm.es/bocm-20261205-3",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/05/BOCM-20261205-3.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/05/BOCM-20261205-3.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/05/BOCM-20261205-3.xml?language=es",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ],
@@ -438,14 +438,14 @@
     {
       "id": "bocm:bocm-20261203-23",
       "source": "bocm",
-      "title": "Formalización contrato – Anuncio de 25 de noviembre de 2026, de formalización del contrato titulado “Obras de nuevos cuartos para tecnologías de la información y las comunicaciones (TICS) y operativos, con espacios para personal de la linea de alta regularidad (LAR 6) de Metro de Madrid”. (Expediente 6012600068) (Contrato 7726000180)",
-      "summary": "Formalización contrato – Anuncio de 25 de noviembre de 2026, de formalización del contrato titulado “Obras de nuevos cuartos para tecnologías de la información y las comunicaciones (TICS) y operativos, con espacios para personal de la linea de alta regularidad (LAR 6) de Metro de Madrid”. (Expediente 6012600068) (Contrato 7726000180)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Formalización contrato– Anuncio de 25 de noviembre de 2026, de formalización del contrato titulado “Obras de nuevos cuartos para tecnologías de la información y las comunicaciones (TICS) y operativos, con espacios para personal de la linea de alta regularidad (LAR 6) de Metro de Madrid”. (Expediente 6012600068) (Contrato 7726000180)",
+      "summary": "Formalización contrato– Anuncio de 25 de noviembre de 2026, de formalización del contrato titulado “Obras de nuevos cuartos para tecnologías de la información y las comunicaciones (TICS) y operativos, con espacios para personal de la linea de alta regularidad (LAR 6) de Metro de Madrid”. (Expediente 6012600068) (Contrato 7726000180)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
       "publishedAt": "2026-12-03",
       "url": "https://www.bocm.es/bocm-20261203-23",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-23.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-23.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-23.xml?language=es",
       "firstSeenAt": "2026-12-04T08:16:08.896Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -454,14 +454,14 @@
     {
       "id": "bocm:bocm-20261203-24",
       "source": "bocm",
-      "title": "Adjudicación contrato – Anuncio de 30 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para servicios topográficos en el servicio de superestructura de vía de Metro de Madrid” (Expediente 6012600020)",
-      "summary": "Adjudicación contrato – Anuncio de 30 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para servicios topográficos en el servicio de superestructura de vía de Metro de Madrid” (Expediente 6012600020)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Adjudicación contrato– Anuncio de 30 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para servicios topográficos en el servicio de superestructura de vía de Metro de Madrid” (Expediente 6012600020)",
+      "summary": "Adjudicación contrato– Anuncio de 30 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para servicios topográficos en el servicio de superestructura de vía de Metro de Madrid” (Expediente 6012600020)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
       "publishedAt": "2026-12-03",
       "url": "https://www.bocm.es/bocm-20261203-24",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-24.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-24.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-24.xml?language=es",
       "firstSeenAt": "2026-12-04T08:16:08.896Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -470,14 +470,14 @@
     {
       "id": "bocm:bocm-20261203-25",
       "source": "bocm",
-      "title": "Convocatoria contrato – Anuncio de 30 de noviembre de 2026, por el que se convoca la licitación para la contratación del servicio de prevención y control de legionelosis en recintos y dependencias de Metro de Madrid. (Expediente 6012600313)",
-      "summary": "Convocatoria contrato – Anuncio de 30 de noviembre de 2026, por el que se convoca la licitación para la contratación del servicio de prevención y control de legionelosis en recintos y dependencias de Metro de Madrid. (Expediente 6012600313)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Convocatoria contrato– Anuncio de 30 de noviembre de 2026, por el que se convoca la licitación para la contratación del servicio de prevención y control de legionelosis en recintos y dependencias de Metro de Madrid. (Expediente 6012600313)",
+      "summary": "Convocatoria contrato– Anuncio de 30 de noviembre de 2026, por el que se convoca la licitación para la contratación del servicio de prevención y control de legionelosis en recintos y dependencias de Metro de Madrid. (Expediente 6012600313)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
       "publishedAt": "2026-12-03",
       "url": "https://www.bocm.es/bocm-20261203-25",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-25.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-25.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-25.xml?language=es",
       "firstSeenAt": "2026-12-04T08:16:08.896Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -486,14 +486,14 @@
     {
       "id": "bocm:bocm-20261203-26",
       "source": "bocm",
-      "title": "Desistimiento contrato – Anuncio de 30 de noviembre de 2026, de desistimiento de la licitación para la contratación de “Obra de actualización del sistema de señalización CBTC, para la automatización del depósito de laguna en la línea 6 de Metro de Madrid”. (Expediente 6012600104)",
-      "summary": "Desistimiento contrato – Anuncio de 30 de noviembre de 2026, de desistimiento de la licitación para la contratación de “Obra de actualización del sistema de señalización CBTC, para la automatización del depósito de laguna en la línea 6 de Metro de Madrid”. (Expediente 6012600104)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Desistimiento contrato– Anuncio de 30 de noviembre de 2026, de desistimiento de la licitación para la contratación de “Obra de actualización del sistema de señalización CBTC, para la automatización del depósito de laguna en la línea 6 de Metro de Madrid”. (Expediente 6012600104)",
+      "summary": "Desistimiento contrato– Anuncio de 30 de noviembre de 2026, de desistimiento de la licitación para la contratación de “Obra de actualización del sistema de señalización CBTC, para la automatización del depósito de laguna en la línea 6 de Metro de Madrid”. (Expediente 6012600104)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Desistimiento contrato",
       "publishedAt": "2026-12-03",
       "url": "https://www.bocm.es/bocm-20261203-26",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-26.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-26.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-26.xml?language=es",
       "firstSeenAt": "2026-12-04T08:16:08.896Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -620,14 +620,14 @@
     {
       "id": "bocm:bocm-20261202-26",
       "source": "bocm",
-      "title": "Adjudicación contrato – Anuncio de 27 de noviembre de 2026, de adjudicación del contrato titulado “Suministro de repuestos exclusivos del proveedor SepsaMedha para el mantenimiento del material móvil de Metro de Madrid”. (Expediente 6012600228)",
-      "summary": "Adjudicación contrato – Anuncio de 27 de noviembre de 2026, de adjudicación del contrato titulado “Suministro de repuestos exclusivos del proveedor SepsaMedha para el mantenimiento del material móvil de Metro de Madrid”. (Expediente 6012600228)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Adjudicación contrato– Anuncio de 27 de noviembre de 2026, de adjudicación del contrato titulado “Suministro de repuestos exclusivos del proveedor SepsaMedha para el mantenimiento del material móvil de Metro de Madrid”. (Expediente 6012600228)",
+      "summary": "Adjudicación contrato– Anuncio de 27 de noviembre de 2026, de adjudicación del contrato titulado “Suministro de repuestos exclusivos del proveedor SepsaMedha para el mantenimiento del material móvil de Metro de Madrid”. (Expediente 6012600228)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
       "publishedAt": "2026-12-02",
       "url": "https://www.bocm.es/bocm-20261202-26",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-26.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-26.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-26.xml?language=es",
       "firstSeenAt": "2026-12-04T08:16:08.896Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -687,14 +687,14 @@
     {
       "id": "bocm:bocm-20261201-36",
       "source": "bocm",
-      "title": "Convocatoria contrato – Anuncio de 26 de noviembre de 2026, por el que se convoca la licitación para la contratación del acuerdo marco para el suministro de rodamientos para el mantenimiento de las instalaciones y el material móvil de Metro Madrid (Expediente 6012600304)",
-      "summary": "Convocatoria contrato – Anuncio de 26 de noviembre de 2026, por el que se convoca la licitación para la contratación del acuerdo marco para el suministro de rodamientos para el mantenimiento de las instalaciones y el material móvil de Metro Madrid (Expediente 6012600304)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Convocatoria contrato– Anuncio de 26 de noviembre de 2026, por el que se convoca la licitación para la contratación del acuerdo marco para el suministro de rodamientos para el mantenimiento de las instalaciones y el material móvil de Metro Madrid (Expediente 6012600304)",
+      "summary": "Convocatoria contrato– Anuncio de 26 de noviembre de 2026, por el que se convoca la licitación para la contratación del acuerdo marco para el suministro de rodamientos para el mantenimiento de las instalaciones y el material móvil de Metro Madrid (Expediente 6012600304)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
       "publishedAt": "2026-12-01",
       "url": "https://www.bocm.es/bocm-20261201-36",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/01/BOCM-20261201-36.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/01/BOCM-20261201-36.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/01/BOCM-20261201-36.xml?language=es",
       "firstSeenAt": "2026-12-04T08:16:08.896Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -703,14 +703,14 @@
     {
       "id": "bocm:bocm-20261201-37",
       "source": "bocm",
-      "title": "Adjudicación contrato – Anuncio de 27 de noviembre de 2026, de adjudicación del contrato titulado “Suministro y sustitución de nuevas baterías condensadoras y evaporadoras en equipos de aire acondicionado de sala en material móvil de la serie 2000 CBTC que circula por la línea 1 de Metro de Madrid, S. A.”. (Expediente 6012600277)",
-      "summary": "Adjudicación contrato – Anuncio de 27 de noviembre de 2026, de adjudicación del contrato titulado “Suministro y sustitución de nuevas baterías condensadoras y evaporadoras en equipos de aire acondicionado de sala en material móvil de la serie 2000 CBTC que circula por la línea 1 de Metro de Madrid, S. A.”. (Expediente 6012600277)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Adjudicación contrato– Anuncio de 27 de noviembre de 2026, de adjudicación del contrato titulado “Suministro y sustitución de nuevas baterías condensadoras y evaporadoras en equipos de aire acondicionado de sala en material móvil de la serie 2000 CBTC que circula por la línea 1 de Metro de Madrid, S. A.”. (Expediente 6012600277)",
+      "summary": "Adjudicación contrato– Anuncio de 27 de noviembre de 2026, de adjudicación del contrato titulado “Suministro y sustitución de nuevas baterías condensadoras y evaporadoras en equipos de aire acondicionado de sala en material móvil de la serie 2000 CBTC que circula por la línea 1 de Metro de Madrid, S. A.”. (Expediente 6012600277)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
       "publishedAt": "2026-12-01",
       "url": "https://www.bocm.es/bocm-20261201-37",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/01/BOCM-20261201-37.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/01/BOCM-20261201-37.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/01/BOCM-20261201-37.xml?language=es",
       "firstSeenAt": "2026-12-04T08:16:08.896Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1021,14 +1021,14 @@
     {
       "id": "bocm:bocm-20261127-37",
       "source": "bocm",
-      "title": "Formalización contrato – Anuncio de 19 de noviembre de 2026, de formalización del contrato titulado “Servicio de revisión y reparación de PCI interestación de Metro de Madrid”. [(Expediente 6012500274)-(Contratos 7226000667 (lote 1) y 7226000668 (lote 2)]",
-      "summary": "Formalización contrato – Anuncio de 19 de noviembre de 2026, de formalización del contrato titulado “Servicio de revisión y reparación de PCI interestación de Metro de Madrid”. [(Expediente 6012500274)-(Contratos 7226000667 (lote 1) y 7226000668 (lote 2)]",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Formalización contrato– Anuncio de 19 de noviembre de 2026, de formalización del contrato titulado “Servicio de revisión y reparación de PCI interestación de Metro de Madrid”. [(Expediente 6012500274)-(Contratos 7226000667 (lote 1) y 7226000668 (lote 2)]",
+      "summary": "Formalización contrato– Anuncio de 19 de noviembre de 2026, de formalización del contrato titulado “Servicio de revisión y reparación de PCI interestación de Metro de Madrid”. [(Expediente 6012500274)-(Contratos 7226000667 (lote 1) y 7226000668 (lote 2)]",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
       "publishedAt": "2026-11-27",
       "url": "https://www.bocm.es/bocm-20261127-37",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/27/BOCM-20261127-37.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/27/BOCM-20261127-37.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/27/BOCM-20261127-37.xml?language=es",
       "firstSeenAt": "2026-11-27T17:23:51.233Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1037,14 +1037,14 @@
     {
       "id": "bocm:bocm-20261127-38",
       "source": "bocm",
-      "title": "Formalización contrato – Anuncio de 19 de noviembre de 2026, de formalización del contrato titulado “Servicio de asistencia técnica para el análisis de la adecuación y puesta en conformidad del equipamiento de taller, equipos de mano y utillaje del Área de Mantenimiento de Material Móvil de Metro de Madrid”. (Expediente 6012600149) - [Contratos 7226000686 (lote 1) y 7226000687 (lote 2)]",
-      "summary": "Formalización contrato – Anuncio de 19 de noviembre de 2026, de formalización del contrato titulado “Servicio de asistencia técnica para el análisis de la adecuación y puesta en conformidad del equipamiento de taller, equipos de mano y utillaje del Área de Mantenimiento de Material Móvil de Metro de Madrid”. (Expediente 6012600149) - [Contratos 7226000686 (lote 1) y 7226000687 (lote 2)]",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Formalización contrato– Anuncio de 19 de noviembre de 2026, de formalización del contrato titulado “Servicio de asistencia técnica para el análisis de la adecuación y puesta en conformidad del equipamiento de taller, equipos de mano y utillaje del Área de Mantenimiento de Material Móvil de Metro de Madrid”. (Expediente 6012600149) - [Contratos 7226000686 (lote 1) y 7226000687 (lote 2)]",
+      "summary": "Formalización contrato– Anuncio de 19 de noviembre de 2026, de formalización del contrato titulado “Servicio de asistencia técnica para el análisis de la adecuación y puesta en conformidad del equipamiento de taller, equipos de mano y utillaje del Área de Mantenimiento de Material Móvil de Metro de Madrid”. (Expediente 6012600149) - [Contratos 7226000686 (lote 1) y 7226000687 (lote 2)]",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
       "publishedAt": "2026-11-27",
       "url": "https://www.bocm.es/bocm-20261127-38",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/27/BOCM-20261127-38.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/27/BOCM-20261127-38.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/27/BOCM-20261127-38.xml?language=es",
       "firstSeenAt": "2026-11-27T17:23:51.233Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1136,14 +1136,14 @@
     {
       "id": "bocm:bocm-20261126-18",
       "source": "bocm",
-      "title": "Formalización contrato – Anuncio de 18 de noviembre de 2026, de formalización del contrato titulado «Suministro de “suspensión primaria 7000 9000” para el mantenimiento de los vehículos de material móvil de Metro de Madrid, S. A.» (expediente 6012600224)-(contrato 5326000264)",
-      "summary": "Formalización contrato – Anuncio de 18 de noviembre de 2026, de formalización del contrato titulado «Suministro de “suspensión primaria 7000 9000” para el mantenimiento de los vehículos de material móvil de Metro de Madrid, S. A.» (expediente 6012600224)-(contrato 5326000264)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Formalización contrato– Anuncio de 18 de noviembre de 2026, de formalización del contrato titulado «Suministro de “suspensión primaria 7000 9000” para el mantenimiento de los vehículos de material móvil de Metro de Madrid, S. A.» (expediente 6012600224)-(contrato 5326000264)",
+      "summary": "Formalización contrato– Anuncio de 18 de noviembre de 2026, de formalización del contrato titulado «Suministro de “suspensión primaria 7000 9000” para el mantenimiento de los vehículos de material móvil de Metro de Madrid, S. A.» (expediente 6012600224)-(contrato 5326000264)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
       "publishedAt": "2026-11-26",
       "url": "https://www.bocm.es/bocm-20261126-18",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-18.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-18.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-18.xml?language=es",
       "firstSeenAt": "2026-11-26T17:39:39.139Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1152,14 +1152,14 @@
     {
       "id": "bocm:bocm-20261126-20",
       "source": "bocm",
-      "title": "Adjudicación contrato – Anuncio de 23 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante IFE (Knorr-Bremse Rail Systems España, S. A. U.), para el mantenimiento de las puertas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600177)",
-      "summary": "Adjudicación contrato – Anuncio de 23 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante IFE (Knorr-Bremse Rail Systems España, S. A. U.), para el mantenimiento de las puertas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600177)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Adjudicación contrato– Anuncio de 23 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante IFE (Knorr-Bremse Rail Systems España, S. A. U.), para el mantenimiento de las puertas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600177)",
+      "summary": "Adjudicación contrato– Anuncio de 23 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante IFE (Knorr-Bremse Rail Systems España, S. A. U.), para el mantenimiento de las puertas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600177)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
       "publishedAt": "2026-11-26",
       "url": "https://www.bocm.es/bocm-20261126-20",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-20.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-20.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-20.xml?language=es",
       "firstSeenAt": "2026-11-26T17:39:39.139Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1253,14 +1253,14 @@
     {
       "id": "bocm:bocm-20261125-25",
       "source": "bocm",
-      "title": "Adjudicación contrato – Anuncio de 20 de noviembre de 2026, de adjudicación del contrato titulado “Suministro de repuestos de inmovilizado del fabricante Knorr-Bremse para el mantenimiento de los trenes del material móvil de Metro de Madrid” (Expediente 6012600150)",
-      "summary": "Adjudicación contrato – Anuncio de 20 de noviembre de 2026, de adjudicación del contrato titulado “Suministro de repuestos de inmovilizado del fabricante Knorr-Bremse para el mantenimiento de los trenes del material móvil de Metro de Madrid” (Expediente 6012600150)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Adjudicación contrato– Anuncio de 20 de noviembre de 2026, de adjudicación del contrato titulado “Suministro de repuestos de inmovilizado del fabricante Knorr-Bremse para el mantenimiento de los trenes del material móvil de Metro de Madrid” (Expediente 6012600150)",
+      "summary": "Adjudicación contrato– Anuncio de 20 de noviembre de 2026, de adjudicación del contrato titulado “Suministro de repuestos de inmovilizado del fabricante Knorr-Bremse para el mantenimiento de los trenes del material móvil de Metro de Madrid” (Expediente 6012600150)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
       "publishedAt": "2026-11-25",
       "url": "https://www.bocm.es/bocm-20261125-25",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-25.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-25.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-25.xml?language=es",
       "firstSeenAt": "2026-11-25T17:54:51.867Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1456,14 +1456,14 @@
     {
       "id": "bocm:bocm-20261124-39",
       "source": "bocm",
-      "title": "Convocatoria contrato – Resolución de 13 de noviembre de 2026, por la que se hace pública la convocatoria del anuncio de licitación del contrato de servicios por procedimiento abierto con pluralidad de criterios A/SUM-041720-2026 denominado “Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid, sito en la avenida de Asturias, 4”",
-      "summary": "Convocatoria contrato – Resolución de 13 de noviembre de 2026, por la que se hace pública la convocatoria del anuncio de licitación del contrato de servicios por procedimiento abierto con pluralidad de criterios A/SUM-041720-2026 denominado “Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid, sito en la avenida de Asturias, 4”",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "RESOLUCIÓN",
+      "title": "Convocatoria contrato– Resolución de 13 de noviembre de 2026, por la que se hace pública la convocatoria del anuncio de licitación del contrato de servicios por procedimiento abierto con pluralidad de criterios A/SUM-041720-2026 denominado “Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid, sito en la avenida de Asturias, 4”",
+      "summary": "Convocatoria contrato– Resolución de 13 de noviembre de 2026, por la que se hace pública la convocatoria del anuncio de licitación del contrato de servicios por procedimiento abierto con pluralidad de criterios A/SUM-041720-2026 denominado “Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid, sito en la avenida de Asturias, 4”",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · O. A. CONSORCIO REGIONAL DE TRANSPORTES PÚBLICOS REGULARES DE MADRID",
+      "publicationType": "Convocatoria contrato",
       "publishedAt": "2026-11-24",
       "url": "https://www.bocm.es/bocm-20261124-39",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-39.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-39.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-39.xml?language=es",
       "firstSeenAt": "2026-11-24T18:48:52.405Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1472,14 +1472,14 @@
     {
       "id": "bocm:bocm-20261124-41",
       "source": "bocm",
-      "title": "Adjudicación contrato – Anuncio de 19 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de productos de iluminación y cables eléctricos para el mantenimiento de las instalaciones fijas y del material móvil de Metro Madrid”. (Expediente 6012600170)",
-      "summary": "Adjudicación contrato – Anuncio de 19 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de productos de iluminación y cables eléctricos para el mantenimiento de las instalaciones fijas y del material móvil de Metro Madrid”. (Expediente 6012600170)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Adjudicación contrato– Anuncio de 19 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de productos de iluminación y cables eléctricos para el mantenimiento de las instalaciones fijas y del material móvil de Metro Madrid”. (Expediente 6012600170)",
+      "summary": "Adjudicación contrato– Anuncio de 19 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de productos de iluminación y cables eléctricos para el mantenimiento de las instalaciones fijas y del material móvil de Metro Madrid”. (Expediente 6012600170)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
       "publishedAt": "2026-11-24",
       "url": "https://www.bocm.es/bocm-20261124-41",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-41.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-41.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-41.xml?language=es",
       "firstSeenAt": "2026-11-24T18:48:52.405Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1488,14 +1488,14 @@
     {
       "id": "bocm:bocm-20261124-42",
       "source": "bocm",
-      "title": "Adjudicación contrato – Anuncio de 19 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para los servicios de asistencia técnica y control de la gestión medioambiental del servicio de superestructura de vía de Metro de Madrid, S. A.”. (Expediente 6012600181)",
-      "summary": "Adjudicación contrato – Anuncio de 19 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para los servicios de asistencia técnica y control de la gestión medioambiental del servicio de superestructura de vía de Metro de Madrid, S. A.”. (Expediente 6012600181)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Adjudicación contrato– Anuncio de 19 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para los servicios de asistencia técnica y control de la gestión medioambiental del servicio de superestructura de vía de Metro de Madrid, S. A.”. (Expediente 6012600181)",
+      "summary": "Adjudicación contrato– Anuncio de 19 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para los servicios de asistencia técnica y control de la gestión medioambiental del servicio de superestructura de vía de Metro de Madrid, S. A.”. (Expediente 6012600181)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
       "publishedAt": "2026-11-24",
       "url": "https://www.bocm.es/bocm-20261124-42",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-42.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-42.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/24/BOCM-20261124-42.xml?language=es",
       "firstSeenAt": "2026-11-24T18:48:52.405Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1605,14 +1605,14 @@
     {
       "id": "bocm:bocm-20261123-23",
       "source": "bocm",
-      "title": "Formalización contrato – Resolución de 13 de noviembre de 2026, de la Secretaría General Técnica de la Consejería de Vivienda, Transportes e Infraestructuras, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del “Contrato de dirección de las obras, coordinación de seguridad y salud y asistencia técnica de las obras de ejecución de instalaciones, y de las obras de ejecución de la señalización, para la ampliación de la línea 11 de Metro de Madrid, tramo Plaza Elíptica-Conde de Casal",
-      "summary": "Formalización contrato – Resolución de 13 de noviembre de 2026, de la Secretaría General Técnica de la Consejería de Vivienda, Transportes e Infraestructuras, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del “Contrato de dirección de las obras, coordinación de seguridad y salud y asistencia técnica de las obras de ejecución de instalaciones, y de las obras de ejecución de la señalización, para la ampliación de la línea 11 de Metro de Madrid, tramo Plaza Elíptica-Conde de Casal",
+      "title": "Formalización contrato– Resolución de 13 de noviembre de 2026, de la Secretaría General Técnica de la Consejería de Vivienda, Transportes e Infraestructuras, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del “Contrato de dirección de las obras, coordinación de seguridad y salud y asistencia técnica de las obras de ejecución de instalaciones, y de las obras de ejecución de la señalización, para la ampliación de la línea 11 de Metro de Madrid, tramo Plaza Elíptica-Conde de Casal",
+      "summary": "Formalización contrato– Resolución de 13 de noviembre de 2026, de la Secretaría General Técnica de la Consejería de Vivienda, Transportes e Infraestructuras, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del “Contrato de dirección de las obras, coordinación de seguridad y salud y asistencia técnica de las obras de ejecución de instalaciones, y de las obras de ejecución de la señalización, para la ampliación de la línea 11 de Metro de Madrid, tramo Plaza Elíptica-Conde de Casal",
       "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "RESOLUCIÓN",
+      "publicationType": "Formalización contrato",
       "publishedAt": "2026-11-23",
       "url": "https://www.bocm.es/bocm-20261123-23",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/23/BOCM-20261123-23.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/23/BOCM-20261123-23.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/23/BOCM-20261123-23.xml?language=es",
       "firstSeenAt": "2026-11-23T19:10:09.110Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
