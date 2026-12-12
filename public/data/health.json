@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T23:56:56.726Z",
+  "generatedAt": "2026-12-12T00:22:31.446Z",
   "records": 7972,
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-10T23:56:56.726Z",
+      "checkedAt": "2026-12-12T00:22:31.446Z",
       "ok": true,
       "partial": true,
-      "message": "22 registros relevantes comprobados; 13 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 22
+      "message": "15 registros relevantes comprobados; 13 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 15
     },
     "contratos": {
-      "checkedAt": "2026-12-10T23:56:56.726Z",
+      "checkedAt": "2026-12-12T00:22:31.446Z",
       "ok": true,
       "partial": false,
-      "message": "6 registros relevantes comprobados",
-      "recordsSeen": 6
+      "message": "7 registros relevantes comprobados",
+      "recordsSeen": 7
     },
     "empleo": {
-      "checkedAt": "2026-12-10T23:56:56.726Z",
+      "checkedAt": "2026-12-12T00:22:31.446Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",

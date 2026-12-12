@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T23:56:56.726Z",
+  "generatedAt": "2026-12-12T00:22:31.446Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-10",
-    "contratos": "2017-02-02 a 2026-12-10",
+    "contratos": "2017-02-02 a 2026-12-11",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-10T23:56:56.726Z",
+      "checkedAt": "2026-12-12T00:22:31.446Z",
       "ok": true,
       "partial": true,
-      "message": "22 registros relevantes comprobados; 13 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 22
+      "message": "15 registros relevantes comprobados; 13 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 15
     },
     "contratos": {
-      "checkedAt": "2026-12-10T23:56:56.726Z",
+      "checkedAt": "2026-12-12T00:22:31.446Z",
       "ok": true,
       "partial": false,
-      "message": "6 registros relevantes comprobados",
-      "recordsSeen": 6
+      "message": "7 registros relevantes comprobados",
+      "recordsSeen": 7
     },
     "empleo": {
-      "checkedAt": "2026-12-10T23:56:56.726Z",
+      "checkedAt": "2026-12-12T00:22:31.446Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,125 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:servicio-apoyo-mantenimiento-soporte-tecnico-control-medida-proteccion-1",
+      "source": "contratos",
+      "title": "Servicio de apoyo al mantenimiento y soporte técnico al control, medida y protección de instalaciones de energía",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600188",
+      "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11T14:10:36+02:00",
+      "deadline": "2026-09-09",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-apoyo-mantenimiento-soporte-tecnico-control-medida-proteccion-1",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012600188;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 586640.65 EUR;",
+      "amount": 586640.65,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-07/6012600188_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:gestion-servicio-seis-puntos-servicio-biblioteca-metro-madrid-bibliometro-0",
+      "source": "contratos",
+      "title": "Gestión del servicio de seis puntos de servicio de biblioteca en el Metro de Madrid (Bibliometro)",
+      "summary": "Id licitación: C-332B/007-26 (A/SER-015143/2026);Órgano de Contratación: Consejería de Cultura, Turismo y Deporte;Importe: 1960254.69 EUR;",
+      "issuer": "Consejería de Cultura, Turismo y Deporte",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "C-332B/007-26 (A/SER-015143/2026)",
+      "amount": 1960254.69,
+      "deadline": "2026-11-20",
+      "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11T13:37:33+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/gestion-servicio-seis-puntos-servicio-biblioteca-metro-madrid-bibliometro-0",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/008_ppt_bibliometro_6_modulos.pdf",
+      "firstSeenAt": "2026-10-29T14:06:35.948Z"
+    },
+    {
+      "id": "contratos:acuerdo-marco-servicios-mantenimiento-correctivo-segundo-nivel-equipos-1",
+      "source": "contratos",
+      "title": "Acuerdo Marco para servicios de mantenimiento correctivo de segundo nivel de equipos con tecnología Sepsa",
+      "summary": "Id licitación: 6012600182;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1400000.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Adjudicada",
+      "status": "Adjudicada",
+      "expediente": "6012600182",
+      "amount": 1400000,
+      "deadline": "2026-09-11",
+      "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11T11:21:39+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicios-mantenimiento-correctivo-segundo-nivel-equipos-1",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-06/6012600182_pliego_de_prescripciones_tecnicas_signed.pdf",
+      "firstSeenAt": "2026-08-05T07:48:11.952Z"
+    },
+    {
+      "id": "contratos:servicio-medico-especialidad-cirugia-ortopedica-traumatologia-cot-3",
+      "source": "contratos",
+      "title": "Servicio médico en la especialidad de Cirugía Ortopédica y Traumatología (COT)",
+      "summary": "Id licitación: 6012600259;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 140000.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Adjudicada",
+      "status": "Adjudicada",
+      "expediente": "6012600259",
+      "amount": 140000,
+      "deadline": "2026-10-27",
+      "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11T11:20:28+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-medico-especialidad-cirugia-ortopedica-traumatologia-cot-3",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600259_ppt_signed.pdf",
+      "firstSeenAt": "2026-10-09T06:38:52.473Z"
+    },
+    {
+      "id": "contratos:suministro-diversos-aceites-grasas-lubricacion-pestanas-carriles-equipos-metro",
+      "source": "contratos",
+      "title": "Suministro de diversos aceites y grasas para la lubricación de pestañas, carriles y equipos en Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012400234",
+      "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11T11:17:45+02:00",
+      "deadline": "2024-07-03",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-diversos-aceites-grasas-lubricacion-pestanas-carriles-equipos-metro",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012400234;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 83160.00 EUR;",
+      "amount": 83160,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-06/6012400234_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-soporte-tecnico-mantenimiento-infraestructura-tecnologica-centro-1",
+      "source": "contratos",
+      "title": "Servicio de soporte técnico para el mantenimiento de la infraestructura tecnológica del Centro de Operaciones de Mantenimiento y de Monitorización de Instalaciones y Telecomunicaciones (COMMIT)",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012200250",
+      "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11T11:14:15+02:00",
+      "deadline": "2022-10-28",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-soporte-tecnico-mantenimiento-infraestructura-tecnologica-centro-1",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012200250;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2925000.00 EUR;Estado: 2Entransicion",
+      "amount": 2925000,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2022-09/6012200250_referencia_ppt_signed_1.pdf"
+    },
+    {
+      "id": "contratos:servicio-mantenimiento-integral-sistemas-seguridad-sacos-recintos",
+      "source": "contratos",
+      "title": "Servicio de mantenimiento integral de sistemas de seguridad en sacos y recintos",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012100334",
+      "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11T11:05:25+02:00",
+      "deadline": "2022-01-24",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-sistemas-seguridad-sacos-recintos",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012100334;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1553914.33 EUR;Estado: 3Cerrada",
+      "amount": 1553914.33,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2021-12/6012100334_referencia_al_pliego_de_prescripciones_tecnicas_signed_1.pdf"
+    },
     {
       "id": "contratos:suministro-mantenimiento-licencias-modulos-software-ptv-visum-2027-2029",
       "source": "contratos",
@@ -991,23 +1110,6 @@
       "firstSeenAt": "2026-12-02T04:16:14.132Z"
     },
     {
-      "id": "contratos:gestion-servicio-seis-puntos-servicio-biblioteca-metro-madrid-bibliometro-0",
-      "source": "contratos",
-      "title": "Gestión del servicio de seis puntos de servicio de biblioteca en el Metro de Madrid (Bibliometro)",
-      "summary": "Id licitación: C-332B/007-26 (A/SER-015143/2026);Órgano de Contratación: Consejería de Cultura, Turismo y Deporte;Importe: 1960254.69 EUR;",
-      "issuer": "Consejería de Cultura, Turismo y Deporte",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "C-332B/007-26 (A/SER-015143/2026)",
-      "amount": 1960254.69,
-      "deadline": "2026-11-20",
-      "publishedAt": "2026-12-01",
-      "updatedAt": "2026-12-01T12:32:37+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/gestion-servicio-seis-puntos-servicio-biblioteca-metro-madrid-bibliometro-0",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/008_ppt_bibliometro_6_modulos.pdf",
-      "firstSeenAt": "2026-10-29T14:06:35.948Z"
-    },
-    {
       "id": "contratos:servicio-reparacion-tarjetas-sdpi-distintas-series-metro-madrid",
       "source": "contratos",
       "title": "Servicio de reparación de las tarjetas SDPI de las distintas series de Metro de Madrid",
@@ -1072,23 +1174,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-redaccion-proyecto-construccion-nueva-estacion-linea-9-metro-desarrollos",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-01/ser.16502.2025_ppt_17.06.2025.an.pdf",
       "firstSeenAt": "2026-08-05T07:48:11.952Z"
-    },
-    {
-      "id": "contratos:servicio-apoyo-mantenimiento-soporte-tecnico-control-medida-proteccion-1",
-      "source": "contratos",
-      "title": "Servicio de apoyo al mantenimiento y soporte técnico al control, medida y protección de instalaciones de energía",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600188",
-      "publishedAt": "2026-11-30",
-      "updatedAt": "2026-11-30T13:48:13+02:00",
-      "deadline": "2026-09-09",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-apoyo-mantenimiento-soporte-tecnico-control-medida-proteccion-1",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012600188;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 586640.65 EUR;",
-      "amount": 586640.65,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-07/6012600188_ppt_signed.pdf"
     },
     {
       "id": "contratos:servicio-modernizacion-actualizacion-mesa-baja-bogies-cuatro-vientos",
@@ -1476,14 +1561,14 @@
     {
       "id": "bocm:bocm-20261126-18",
       "source": "bocm",
-      "title": "Formalización contrato– Anuncio de 18 de noviembre de 2026, de formalización del contrato titulado «Suministro de “suspensión primaria 7000 9000” para el mantenimiento de los vehículos de material móvil de Metro de Madrid, S. A.» (expediente 6012600224)-(contrato 5326000264)",
-      "summary": "Formalización contrato– Anuncio de 18 de noviembre de 2026, de formalización del contrato titulado «Suministro de “suspensión primaria 7000 9000” para el mantenimiento de los vehículos de material móvil de Metro de Madrid, S. A.» (expediente 6012600224)-(contrato 5326000264)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
-      "publicationType": "Formalización contrato",
+      "title": "Formalización contrato – Anuncio de 18 de noviembre de 2026, de formalización del contrato titulado «Suministro de “suspensión primaria 7000 9000” para el mantenimiento de los vehículos de material móvil de Metro de Madrid, S. A.» (expediente 6012600224)-(contrato 5326000264)",
+      "summary": "Formalización contrato – Anuncio de 18 de noviembre de 2026, de formalización del contrato titulado «Suministro de “suspensión primaria 7000 9000” para el mantenimiento de los vehículos de material móvil de Metro de Madrid, S. A.» (expediente 6012600224)-(contrato 5326000264)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
+      "publicationType": "ANUNCIO",
       "publishedAt": "2026-11-26",
       "url": "https://www.bocm.es/bocm-20261126-18",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-18.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-18.xml?language=es",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-18.xml",
       "firstSeenAt": "2026-11-26T17:39:39.139Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1492,14 +1577,14 @@
     {
       "id": "bocm:bocm-20261126-20",
       "source": "bocm",
-      "title": "Adjudicación contrato– Anuncio de 23 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante IFE (Knorr-Bremse Rail Systems España, S. A. U.), para el mantenimiento de las puertas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600177)",
-      "summary": "Adjudicación contrato– Anuncio de 23 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante IFE (Knorr-Bremse Rail Systems España, S. A. U.), para el mantenimiento de las puertas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600177)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
-      "publicationType": "Adjudicación contrato",
+      "title": "Adjudicación contrato – Anuncio de 23 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante IFE (Knorr-Bremse Rail Systems España, S. A. U.), para el mantenimiento de las puertas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600177)",
+      "summary": "Adjudicación contrato – Anuncio de 23 de noviembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante IFE (Knorr-Bremse Rail Systems España, S. A. U.), para el mantenimiento de las puertas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600177)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
+      "publicationType": "ANUNCIO",
       "publishedAt": "2026-11-26",
       "url": "https://www.bocm.es/bocm-20261126-20",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-20.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-20.xml?language=es",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-20.xml",
       "firstSeenAt": "2026-11-26T17:39:39.139Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -2680,23 +2765,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-03/6012400105_pliego_de_condiciones_particulares_signed_2.pdf"
     },
     {
-      "id": "contratos:servicio-medico-especialidad-cirugia-ortopedica-traumatologia-cot-3",
-      "source": "contratos",
-      "title": "Servicio médico en la especialidad de Cirugía Ortopédica y Traumatología (COT)",
-      "summary": "Id licitación: 6012600259;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 140000.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600259",
-      "amount": 140000,
-      "deadline": "2026-10-27",
-      "publishedAt": "2026-11-10",
-      "updatedAt": "2026-11-10T11:23:45+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-medico-especialidad-cirugia-ortopedica-traumatologia-cot-3",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600259_ppt_signed.pdf",
-      "firstSeenAt": "2026-10-09T06:38:52.473Z"
-    },
-    {
       "id": "contratos:obras-dotacion-cobertura-radio-tetra-salidas-emergencia-metro-madrid",
       "source": "contratos",
       "title": "Obras de dotación de cobertura radio Tetra en salidas de emergencia de Metro de Madrid",
@@ -3747,23 +3815,6 @@
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ]
-    },
-    {
-      "id": "contratos:acuerdo-marco-servicios-mantenimiento-correctivo-segundo-nivel-equipos-1",
-      "source": "contratos",
-      "title": "Acuerdo Marco para servicios de mantenimiento correctivo de segundo nivel de equipos con tecnología Sepsa",
-      "summary": "Id licitación: 6012600182;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1400000.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600182",
-      "amount": 1400000,
-      "deadline": "2026-09-11",
-      "publishedAt": "2026-10-09",
-      "updatedAt": "2026-10-09T11:22:16+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicios-mantenimiento-correctivo-segundo-nivel-equipos-1",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-06/6012600182_pliego_de_prescripciones_tecnicas_signed.pdf",
-      "firstSeenAt": "2026-08-05T07:48:11.952Z"
     },
     {
       "id": "bocm:bocm-20261009-39",
@@ -10994,20 +11045,6 @@
       "updatedAt": "2026-05-14T09:22:00+02:00",
       "deadline": "2022-08-10",
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-reparacion-equipos-plantas-energia-fabricante-enertel",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z"
-    },
-    {
-      "id": "contratos:servicio-mantenimiento-integral-sistemas-seguridad-sacos-recintos",
-      "source": "contratos",
-      "title": "Servicio de mantenimiento integral de sistemas de seguridad en sacos y recintos",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Convocatoria anunciada a licitación",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012100334",
-      "publishedAt": "2026-05-13",
-      "updatedAt": "2026-05-13T13:22:00+02:00",
-      "deadline": "2022-01-24",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-sistemas-seguridad-sacos-recintos",
       "firstSeenAt": "2026-08-05T08:03:18.389Z"
     },
     {
@@ -31641,20 +31678,6 @@
       "publishedAt": "2024-10-30",
       "updatedAt": "2024-10-30T09:14:00+02:00",
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-repuestos-exclusivos-venta-peaje-fabricante-indra-sistemas-sa",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z"
-    },
-    {
-      "id": "contratos:suministro-diversos-aceites-grasas-lubricacion-pestanas-carriles-equipos-metro",
-      "source": "contratos",
-      "title": "Suministro de diversos aceites y grasas para la lubricación de pestañas, carriles y equipos en Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Convocatoria anunciada a licitación",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012400234",
-      "publishedAt": "2024-10-30",
-      "updatedAt": "2024-10-30T07:51:00+02:00",
-      "deadline": "2024-07-03",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-diversos-aceites-grasas-lubricacion-pestanas-carriles-equipos-metro",
       "firstSeenAt": "2026-08-05T08:03:18.389Z"
     },
     {
@@ -52418,20 +52441,6 @@
       "publishedAt": "2023-03-15",
       "updatedAt": "2023-03-15T13:53:00+02:00",
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/cesion-temporal-uso-espacios-instalacion-explotacion-soportes-publicidad-0",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z"
-    },
-    {
-      "id": "contratos:servicio-soporte-tecnico-mantenimiento-infraestructura-tecnologica-centro-1",
-      "source": "contratos",
-      "title": "Servicio de soporte técnico para el mantenimiento de la infraestructura tecnológica del Centro de Operaciones de Mantenimiento y de Monitorización de Instalaciones y Telecomunicaciones (COMMIT)",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Convocatoria anunciada a licitación",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012200250",
-      "publishedAt": "2023-03-15",
-      "updatedAt": "2023-03-15T09:59:00+02:00",
-      "deadline": "2022-10-28",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-soporte-tecnico-mantenimiento-infraestructura-tecnologica-centro-1",
       "firstSeenAt": "2026-08-05T08:03:18.389Z"
     },
     {
