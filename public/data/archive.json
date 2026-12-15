@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T22:44:47.359Z",
+  "generatedAt": "2026-12-15T03:27:35.551Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-10",
-    "contratos": "2017-02-02 a 2026-12-11",
+    "contratos": "2017-02-02 a 2026-12-14",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-13T22:44:47.359Z",
+      "checkedAt": "2026-12-15T03:27:35.551Z",
       "ok": true,
       "partial": true,
-      "message": "11 registros relevantes comprobados; 9 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 11
+      "message": "3 registros relevantes comprobados; 16 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 3
     },
     "contratos": {
-      "checkedAt": "2026-12-13T22:44:47.359Z",
+      "checkedAt": "2026-12-15T03:27:35.551Z",
       "ok": true,
       "partial": false,
-      "message": "7 registros relevantes comprobados",
-      "recordsSeen": 7
+      "message": "4 registros relevantes comprobados",
+      "recordsSeen": 4
     },
     "empleo": {
-      "checkedAt": "2026-12-13T22:44:47.359Z",
+      "checkedAt": "2026-12-15T03:27:35.551Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,74 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:servicio-reparacion-equipos-sistema-control-estaciones-fabricante-schneider-2",
+      "source": "contratos",
+      "title": "Servicio de reparación de equipos del sistema de control de estaciones del fabricante Schneider",
+      "summary": "Id licitación: 6012600300;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 176187.50 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600300",
+      "amount": 176187.5,
+      "deadline": "2026-12-09",
+      "publishedAt": "2026-12-14",
+      "updatedAt": "2026-12-14T13:04:34+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-reparacion-equipos-sistema-control-estaciones-fabricante-schneider-2",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600300_pliego_de_prescripciones_tecnicas_signed.pdf",
+      "firstSeenAt": "2026-11-18T16:22:00.982Z"
+    },
+    {
+      "id": "contratos:servicio-proyecto-despliegue-asistente-operativo-lar-fase-1",
+      "source": "contratos",
+      "title": "Servicio de proyecto para el despliegue del asistente operativo Lar – fase 1",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600217",
+      "publishedAt": "2026-12-14",
+      "updatedAt": "2026-12-14T13:02:56+02:00",
+      "deadline": "2026-09-21",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-proyecto-despliegue-asistente-operativo-lar-fase-1",
+      "firstSeenAt": "2026-08-11T10:29:06.918Z",
+      "summary": "Id licitación: 6012600217;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2818025.51 EUR;",
+      "amount": 2818025.51,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600217_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:obras-implantacion-ascensores-estaciones-tetuan-puente-vallecas-carabanchel",
+      "source": "contratos",
+      "title": "Obras de implantación de ascensores en las estaciones de Tetuán, Puente de Vallecas, Carabanchel, Campamento, Ciudad Lineal y Canillejas de las Líneas 1 y 5 de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012400331",
+      "publishedAt": "2026-12-14",
+      "updatedAt": "2026-12-14T12:53:04+02:00",
+      "deadline": "2024-10-24",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-implantacion-ascensores-estaciones-tetuan-puente-vallecas-carabanchel",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012400331;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 17203274.39 EUR;",
+      "amount": 17203274.39,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-09/6012400331_pcp_signed.pdf"
+    },
+    {
+      "id": "contratos:acuerdo-marco-suministro-suscripcion-mantenimiento-licencias-aplicaciones-1",
+      "source": "contratos",
+      "title": "Acuerdo marco para el suministro para la suscripción y mantenimiento de licencias de aplicaciones informáticas comerciales de puesto cliente para Metro de Madrid.",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600241",
+      "publishedAt": "2026-12-14",
+      "updatedAt": "2026-12-14T11:24:15+02:00",
+      "deadline": "2026-11-03",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-suministro-suscripcion-mantenimiento-licencias-aplicaciones-1",
+      "firstSeenAt": "2026-09-03T09:40:54.691Z",
+      "summary": "Id licitación: 6012600241;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1500000.00 EUR;",
+      "amount": 1500000,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600241_ppt_signed.pdf"
+    },
     {
       "id": "contratos:servicio-apoyo-mantenimiento-soporte-tecnico-control-medida-proteccion-1",
       "source": "contratos",
@@ -991,23 +1059,6 @@
       "summary": "Id licitación: 6012100357;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2750000.00 EUR;Estado: 3Cerrada",
       "amount": 2750000,
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2021-12/6012100357_referencia_al_pliego_de_prescripciones_tecnicas_signed.pdf"
-    },
-    {
-      "id": "contratos:servicio-proyecto-despliegue-asistente-operativo-lar-fase-1",
-      "source": "contratos",
-      "title": "Servicio de proyecto para el despliegue del asistente operativo Lar – fase 1",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600217",
-      "publishedAt": "2026-12-02",
-      "updatedAt": "2026-12-02T13:33:04+02:00",
-      "deadline": "2026-09-21",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-proyecto-despliegue-asistente-operativo-lar-fase-1",
-      "firstSeenAt": "2026-08-11T10:29:06.918Z",
-      "summary": "Id licitación: 6012600217;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2818025.51 EUR;",
-      "amount": 2818025.51,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600217_ppt_signed.pdf"
     },
     {
       "id": "contratos:suministro-servicio-instalacion-renovacion-ipc-industrial-pc-enclavamientos",
@@ -2277,40 +2328,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-bobinas-celulosa-empleadas-distintas-dependencias-metro-madrid-1",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600282_pliego_de_prescripciones_tecnicas_signed.pdf",
       "firstSeenAt": "2026-10-26T14:06:46.719Z"
-    },
-    {
-      "id": "contratos:acuerdo-marco-suministro-suscripcion-mantenimiento-licencias-aplicaciones-1",
-      "source": "contratos",
-      "title": "Acuerdo marco para el suministro para la suscripción y mantenimiento de licencias de aplicaciones informáticas comerciales de puesto cliente para Metro de Madrid.",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600241",
-      "publishedAt": "2026-11-18",
-      "updatedAt": "2026-11-18T12:13:06+02:00",
-      "deadline": "2026-11-03",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-suministro-suscripcion-mantenimiento-licencias-aplicaciones-1",
-      "firstSeenAt": "2026-09-03T09:40:54.691Z",
-      "summary": "Id licitación: 6012600241;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1500000.00 EUR;",
-      "amount": 1500000,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600241_ppt_signed.pdf"
-    },
-    {
-      "id": "contratos:servicio-reparacion-equipos-sistema-control-estaciones-fabricante-schneider-2",
-      "source": "contratos",
-      "title": "Servicio de reparación de equipos del sistema de control de estaciones del fabricante Schneider",
-      "summary": "Id licitación: 6012600300;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 176187.50 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "En plazo",
-      "status": "En plazo",
-      "expediente": "6012600300",
-      "amount": 176187.5,
-      "deadline": "2026-12-09",
-      "publishedAt": "2026-11-18",
-      "updatedAt": "2026-11-18T10:38:01+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-reparacion-equipos-sistema-control-estaciones-fabricante-schneider-2",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600300_pliego_de_prescripciones_tecnicas_signed.pdf",
-      "firstSeenAt": "2026-11-18T16:22:00.982Z"
     },
     {
       "id": "bocm:bocm-20261118-35",
@@ -5051,23 +5068,6 @@
       "summary": "Id licitación: 6012600163;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 357082.58 EUR;",
       "amount": 357082.58,
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-05/6012600163_pliego_de_prescripciones_tecnicas_signed.pdf"
-    },
-    {
-      "id": "contratos:obras-implantacion-ascensores-estaciones-tetuan-puente-vallecas-carabanchel",
-      "source": "contratos",
-      "title": "Obras de implantación de ascensores en las estaciones de Tetuán, Puente de Vallecas, Carabanchel, Campamento, Ciudad Lineal y Canillejas de las Líneas 1 y 5 de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012400331",
-      "publishedAt": "2026-09-30",
-      "updatedAt": "2026-09-30T10:08:29+02:00",
-      "deadline": "2024-10-24",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-implantacion-ascensores-estaciones-tetuan-puente-vallecas-carabanchel",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012400331;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 17203274.39 EUR;",
-      "amount": 17203274.39,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-09/6012400331_pcp_signed.pdf"
     },
     {
       "id": "contratos:suministro-sistemas-alimentacion-electrica-mantenimiento-instalaciones",
