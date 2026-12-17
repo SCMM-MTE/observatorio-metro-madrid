@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T17:53:26.437Z",
+  "generatedAt": "2026-12-17T00:51:17.110Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-10",
-    "contratos": "2017-02-02 a 2026-12-16",
+    "contratos": "2017-02-02 a 2026-12-17",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-16T17:53:26.437Z",
+      "checkedAt": "2026-12-17T00:51:17.110Z",
       "ok": true,
-      "partial": false,
-      "message": "19 registros relevantes comprobados",
-      "recordsSeen": 19
+      "partial": true,
+      "message": "8 registros relevantes comprobados; 9 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 8
     },
     "contratos": {
-      "checkedAt": "2026-12-16T17:53:26.437Z",
+      "checkedAt": "2026-12-17T00:51:17.110Z",
       "ok": true,
       "partial": false,
-      "message": "13 registros relevantes comprobados",
-      "recordsSeen": 13
+      "message": "14 registros relevantes comprobados",
+      "recordsSeen": 14
     },
     "empleo": {
-      "checkedAt": "2026-12-16T17:53:26.437Z",
+      "checkedAt": "2026-12-17T00:51:17.110Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,23 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:obras-reparacion-trazado-cables-alta-tension-1",
+      "source": "contratos",
+      "title": "Obras de reparación y trazado de cables de alta tensión",
+      "summary": "Id licitación: 6012600301;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 379200.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600301",
+      "amount": 379200,
+      "deadline": "2026-12-16",
+      "publishedAt": "2026-12-17",
+      "updatedAt": "2026-12-17T00:12:38+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-reparacion-trazado-cables-alta-tension-1",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600301_pliego_de_prescripciones_tecnicas_signed.pdf",
+      "firstSeenAt": "2026-11-25T17:54:51.867Z"
+    },
     {
       "id": "contratos:suministro-sistemas-via-placa-fijacion-directa-tecnologia-adherizada-mantenimiento",
       "source": "contratos",
@@ -1792,23 +1809,6 @@
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ]
-    },
-    {
-      "id": "contratos:obras-reparacion-trazado-cables-alta-tension-1",
-      "source": "contratos",
-      "title": "Obras de reparación y trazado de cables de alta tensión",
-      "summary": "Id licitación: 6012600301;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 379200.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "En plazo",
-      "status": "En plazo",
-      "expediente": "6012600301",
-      "amount": 379200,
-      "deadline": "2026-12-16",
-      "publishedAt": "2026-11-25",
-      "updatedAt": "2026-11-25T09:57:24+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-reparacion-trazado-cables-alta-tension-1",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600301_pliego_de_prescripciones_tecnicas_signed.pdf",
-      "firstSeenAt": "2026-11-25T17:54:51.867Z"
     },
     {
       "id": "contratos:servicio-mantenimiento-integral-maquinas-automaticas-venta-titulos-transporte-0",
