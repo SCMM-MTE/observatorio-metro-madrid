@@ -1,29 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T13:44:46.598Z",
+  "generatedAt": "2026-12-18T22:41:04.470Z",
   "coverage": {
-    "bocm": "2009-12-01 a 2026-12-17",
+    "bocm": "2009-12-01 a 2026-12-18",
     "contratos": "2017-02-02 a 2026-12-18",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-18T13:44:46.598Z",
-      "ok": false,
-      "message": "Error de consulta: fallaron RSS y buscador reciente: BOCM-20261214299.xml: No se pudo consultar https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/14/BOCM-20261214299.xml?language=es: UND_ERR_CONNECT_TIMEOUT | BOCM-2026",
-      "recordsSeen": 0
+      "checkedAt": "2026-12-18T22:41:04.470Z",
+      "ok": true,
+      "partial": true,
+      "message": "24 registros relevantes comprobados; 10 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 24
     },
     "contratos": {
-      "checkedAt": "2026-12-18T13:44:46.598Z",
+      "checkedAt": "2026-12-18T22:41:04.470Z",
       "ok": true,
       "partial": false,
-      "message": "11 registros relevantes comprobados",
-      "recordsSeen": 11
+      "message": "10 registros relevantes comprobados",
+      "recordsSeen": 10
     },
     "empleo": {
-      "checkedAt": "2026-12-18T13:44:46.598Z",
-      "ok": false,
-      "message": "Error de consulta: El portal de Empleo Metro ha rechazado temporalmente la consulta automatizada",
+      "checkedAt": "2026-12-18T22:41:04.470Z",
+      "ok": true,
+      "partial": true,
+      "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
       "recordsSeen": 0
     }
   },
@@ -211,6 +213,19 @@
       "updatedAt": "2026-12-18T08:46:41+02:00",
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/tramitacion-emergencia-servicios-direccion-obra-coordinacion-seguridad-salud",
       "firstSeenAt": "2026-12-18T13:44:46.598Z"
+    },
+    {
+      "id": "bocm:bocm-20261218-21",
+      "source": "bocm",
+      "title": "Convocatoria contrato– Anuncio de 15 de diciembre de 2026, por el que se convoca la licitación para la contratación del soporte al mantenimiento de pozos de ventilación (Expediente 6012600334)",
+      "summary": "Convocatoria contrato– Anuncio de 15 de diciembre de 2026, por el que se convoca la licitación para la contratación del soporte al mantenimiento de pozos de ventilación (Expediente 6012600334)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
+      "publishedAt": "2026-12-18",
+      "url": "https://www.bocm.es/bocm-20261218-21",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/18/BOCM-20261218-21.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/18/BOCM-20261218-21.xml?language=es",
+      "firstSeenAt": "2026-12-18T22:41:04.470Z"
     },
     {
       "id": "contratos:suministro-repuestos-inmovilizado-fabricante-indra-sistemas-sa-mantenimiento",
@@ -417,18 +432,31 @@
     {
       "id": "bocm:bocm-20261217-33",
       "source": "bocm",
-      "title": "Adjudicación contrato – Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
-      "summary": "Adjudicación contrato – Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Adjudicación contrato– Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
+      "summary": "Adjudicación contrato– Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
       "publishedAt": "2026-12-17",
       "url": "https://www.bocm.es/bocm-20261217-33",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/17/BOCM-20261217-33.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/17/BOCM-20261217-33.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/17/BOCM-20261217-33.xml?language=es",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ],
       "firstSeenAt": "2026-12-17T14:08:20.876Z"
+    },
+    {
+      "id": "bocm:bocm-20261217-34",
+      "source": "bocm",
+      "title": "Convocatoria contrato– Anuncio de 14 de diciembre de 2026, por el que se convoca la licitación para la contratación de un acuerdo marco para servicios de adecuación y conservación de cuartos y salas técnicas en estaciones, recintos y dependencias (Expediente 6012600333)",
+      "summary": "Convocatoria contrato– Anuncio de 14 de diciembre de 2026, por el que se convoca la licitación para la contratación de un acuerdo marco para servicios de adecuación y conservación de cuartos y salas técnicas en estaciones, recintos y dependencias (Expediente 6012600333)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
+      "publishedAt": "2026-12-17",
+      "url": "https://www.bocm.es/bocm-20261217-34",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/17/BOCM-20261217-34.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/17/BOCM-20261217-34.xml?language=es",
+      "firstSeenAt": "2026-12-18T22:41:04.470Z"
     },
     {
       "id": "contratos:suministro-sistemas-via-placa-fijacion-directa-tecnologia-adherizada-mantenimiento",
@@ -719,6 +747,32 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600216_referencia_al_ppt_y_anexos_signed.pdf"
     },
     {
+      "id": "bocm:bocm-20261215-41",
+      "source": "bocm",
+      "title": "Adjudicación contrato– Anuncio de adjudicación de 10 de diciembre de 2026, del contrato titulado “Acuerdo Marco para servicios de mantenimiento correctivo de segundo nivel de equipos con tecnología Sepsa”. (Expediente 6012600182)",
+      "summary": "Adjudicación contrato– Anuncio de adjudicación de 10 de diciembre de 2026, del contrato titulado “Acuerdo Marco para servicios de mantenimiento correctivo de segundo nivel de equipos con tecnología Sepsa”. (Expediente 6012600182)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
+      "publishedAt": "2026-12-15",
+      "url": "https://www.bocm.es/bocm-20261215-41",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/15/BOCM-20261215-41.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/15/BOCM-20261215-41.xml?language=es",
+      "firstSeenAt": "2026-12-18T22:41:04.470Z"
+    },
+    {
+      "id": "bocm:bocm-20261215-40",
+      "source": "bocm",
+      "title": "Adjudicación contrato– Anuncio de 10 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de mantenimiento integral de sistemas de seguridad en sacos y recintos”. (Expediente 6012600216)",
+      "summary": "Adjudicación contrato– Anuncio de 10 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de mantenimiento integral de sistemas de seguridad en sacos y recintos”. (Expediente 6012600216)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
+      "publishedAt": "2026-12-15",
+      "url": "https://www.bocm.es/bocm-20261215-40",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/15/BOCM-20261215-40.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/15/BOCM-20261215-40.xml?language=es",
+      "firstSeenAt": "2026-12-18T22:41:04.470Z"
+    },
+    {
       "id": "contratos:servicio-reparacion-equipos-sistema-control-estaciones-fabricante-schneider-2",
       "source": "contratos",
       "title": "Servicio de reparación de equipos del sistema de control de estaciones del fabricante Schneider",
@@ -940,14 +994,14 @@
     {
       "id": "bocm:bocm-20261210-28",
       "source": "bocm",
-      "title": "Convocatoria contrato – Anuncio de 4 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de limpieza de los depósitos y cochera Puerta de Arganda de Metro de Madrid (Expediente 6012600322)",
-      "summary": "Convocatoria contrato – Anuncio de 4 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de limpieza de los depósitos y cochera Puerta de Arganda de Metro de Madrid (Expediente 6012600322)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Convocatoria contrato– Anuncio de 4 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de limpieza de los depósitos y cochera Puerta de Arganda de Metro de Madrid (Expediente 6012600322)",
+      "summary": "Convocatoria contrato– Anuncio de 4 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de limpieza de los depósitos y cochera Puerta de Arganda de Metro de Madrid (Expediente 6012600322)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
       "publishedAt": "2026-12-10",
       "url": "https://www.bocm.es/bocm-20261210-28",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-28.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-28.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-28.xml?language=es",
       "firstSeenAt": "2026-12-10T23:56:56.726Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -956,14 +1010,14 @@
     {
       "id": "bocm:bocm-20261210-27",
       "source": "bocm",
-      "title": "Formalización contrato – Anuncio de 27 de noviembre de 2026, de formalización del contrato titulado “Servicio de reparación defectos tras inspección/revisión reglamentaria en instalaciones de baja tensión para Metro de Madrid”. (Expediente 6012600096). (Contratos: Lote 1: 7226000652, lote 2: 7226000650 y lote 3: 7226000651)",
-      "summary": "Formalización contrato – Anuncio de 27 de noviembre de 2026, de formalización del contrato titulado “Servicio de reparación defectos tras inspección/revisión reglamentaria en instalaciones de baja tensión para Metro de Madrid”. (Expediente 6012600096). (Contratos: Lote 1: 7226000652, lote 2: 7226000650 y lote 3: 7226000651)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Formalización contrato– Anuncio de 27 de noviembre de 2026, de formalización del contrato titulado “Servicio de reparación defectos tras inspección/revisión reglamentaria en instalaciones de baja tensión para Metro de Madrid”. (Expediente 6012600096). (Contratos: Lote 1: 7226000652, lote 2: 7226000650 y lote 3: 7226000651)",
+      "summary": "Formalización contrato– Anuncio de 27 de noviembre de 2026, de formalización del contrato titulado “Servicio de reparación defectos tras inspección/revisión reglamentaria en instalaciones de baja tensión para Metro de Madrid”. (Expediente 6012600096). (Contratos: Lote 1: 7226000652, lote 2: 7226000650 y lote 3: 7226000651)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
       "publishedAt": "2026-12-10",
       "url": "https://www.bocm.es/bocm-20261210-27",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-27.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-27.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-27.xml?language=es",
       "firstSeenAt": "2026-12-10T23:56:56.726Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
@@ -1208,30 +1262,82 @@
     {
       "id": "bocm:bocm-20261209-26",
       "source": "bocm",
-      "title": "Convocatoria contrato – Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del suministro y mantenimiento integral de carretillas elevadoras y apiladoras para las instalaciones de Metro de Madrid (Expediente 6012600310)",
-      "summary": "Convocatoria contrato – Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del suministro y mantenimiento integral de carretillas elevadoras y apiladoras para las instalaciones de Metro de Madrid (Expediente 6012600310)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Convocatoria contrato– Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del suministro y mantenimiento integral de carretillas elevadoras y apiladoras para las instalaciones de Metro de Madrid (Expediente 6012600310)",
+      "summary": "Convocatoria contrato– Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del suministro y mantenimiento integral de carretillas elevadoras y apiladoras para las instalaciones de Metro de Madrid (Expediente 6012600310)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
       "publishedAt": "2026-12-09",
       "url": "https://www.bocm.es/bocm-20261209-26",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-26.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-26.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-26.xml?language=es",
       "firstSeenAt": "2026-12-09T22:16:17.958Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ]
     },
     {
+      "id": "bocm:bocm-20261209-27",
+      "source": "bocm",
+      "title": "Convocatoria contrato– Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de revisiones modulares y limpieza de fosos en escaleras mecánicas (Expediente 6012600321)",
+      "summary": "Convocatoria contrato– Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de revisiones modulares y limpieza de fosos en escaleras mecánicas (Expediente 6012600321)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
+      "publishedAt": "2026-12-09",
+      "url": "https://www.bocm.es/bocm-20261209-27",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-27.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-27.xml?language=es",
+      "firstSeenAt": "2026-12-18T22:41:04.470Z"
+    },
+    {
+      "id": "bocm:bocm-20261209-28",
+      "source": "bocm",
+      "title": "Convocatoria contrato– Anuncio de 2 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de apoyo al mantenimiento de instalaciones de línea aérea en vías principales y depósitos. (Expediente 6012600320)",
+      "summary": "Convocatoria contrato– Anuncio de 2 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de apoyo al mantenimiento de instalaciones de línea aérea en vías principales y depósitos. (Expediente 6012600320)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
+      "publishedAt": "2026-12-09",
+      "url": "https://www.bocm.es/bocm-20261209-28",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-28.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-28.xml?language=es",
+      "firstSeenAt": "2026-12-18T22:41:04.470Z"
+    },
+    {
+      "id": "bocm:bocm-20261209-24",
+      "source": "bocm",
+      "title": "Adjudicación contrato– Anuncio de 1 de diciembre de 2026, de adjudicación del contrato titulado “Suministro para el soporte al mantenimiento de cancelas y sistemas de apertura asistida de puertas”. (Expediente 6012600180)",
+      "summary": "Adjudicación contrato– Anuncio de 1 de diciembre de 2026, de adjudicación del contrato titulado “Suministro para el soporte al mantenimiento de cancelas y sistemas de apertura asistida de puertas”. (Expediente 6012600180)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
+      "publishedAt": "2026-12-09",
+      "url": "https://www.bocm.es/bocm-20261209-24",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-24.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-24.xml?language=es",
+      "firstSeenAt": "2026-12-18T22:41:04.470Z"
+    },
+    {
+      "id": "bocm:bocm-20261209-25",
+      "source": "bocm",
+      "title": "Convocatoria contrato– Anuncio de 1 de diciembre de 2026, de decisión de no celebrar el contrato de la licitación para la contratación del “Servicio de mantenimiento de los sistemas centrales de protección contraincendios (PCI)”. (Expediente 6012600269)",
+      "summary": "Convocatoria contrato– Anuncio de 1 de diciembre de 2026, de decisión de no celebrar el contrato de la licitación para la contratación del “Servicio de mantenimiento de los sistemas centrales de protección contraincendios (PCI)”. (Expediente 6012600269)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Convocatoria contrato",
+      "publishedAt": "2026-12-09",
+      "url": "https://www.bocm.es/bocm-20261209-25",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-25.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-25.xml?language=es",
+      "firstSeenAt": "2026-12-18T22:41:04.470Z"
+    },
+    {
       "id": "bocm:bocm-20261205-3",
       "source": "bocm",
-      "title": "Convenio – Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023",
-      "summary": "Convenio – Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023",
+      "title": "Convenio– Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023",
+      "summary": "Convenio– Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023",
       "issuer": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
-      "publicationType": "ADENDA",
+      "publicationType": "Convenio",
       "publishedAt": "2026-12-05",
       "url": "https://www.bocm.es/bocm-20261205-3",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/05/BOCM-20261205-3.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/05/BOCM-20261205-3.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/05/BOCM-20261205-3.xml?language=es",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ],
@@ -1612,9 +1718,9 @@
       "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
       "publicationType": "ANUNCIO",
       "publishedAt": "2026-12-02",
-      "url": "https://www.bocm.es/bocm-20261202-26",
+      "url": "https://www.bocm.es/bocm-20261202-26?language=es",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-26.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-26.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-26.xml?language=es",
       "firstSeenAt": "2026-12-04T08:16:08.896Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
