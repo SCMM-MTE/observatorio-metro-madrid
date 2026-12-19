@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T22:41:04.470Z",
+  "generatedAt": "2026-12-19T13:04:15.718Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-18",
-    "contratos": "2017-02-02 a 2026-12-18",
+    "contratos": "2017-02-02 a 2026-12-19",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-18T22:41:04.470Z",
-      "ok": true,
-      "partial": true,
-      "message": "24 registros relevantes comprobados; 10 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 24
-    },
-    "contratos": {
-      "checkedAt": "2026-12-18T22:41:04.470Z",
+      "checkedAt": "2026-12-19T13:04:15.718Z",
       "ok": true,
       "partial": false,
-      "message": "10 registros relevantes comprobados",
-      "recordsSeen": 10
+      "message": "22 registros relevantes comprobados",
+      "recordsSeen": 22
+    },
+    "contratos": {
+      "checkedAt": "2026-12-19T13:04:15.718Z",
+      "ok": true,
+      "partial": false,
+      "message": "11 registros relevantes comprobados",
+      "recordsSeen": 11
     },
     "empleo": {
-      "checkedAt": "2026-12-18T22:41:04.470Z",
+      "checkedAt": "2026-12-19T13:04:15.718Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,23 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:suministro-filtros-mantas-filtro-conjuntos-bastidor-filtro-sistemas-1",
+      "source": "contratos",
+      "title": "Suministro de filtros, mantas filtro y conjuntos bastidor-filtro para los sistemas de climatización y ventilación de las distintas series de material móvil e instalaciones en la red de Metro de Madrid",
+      "summary": "Id licitación: 6012600309;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 424730.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600309",
+      "amount": 424730,
+      "deadline": "2026-12-18",
+      "publishedAt": "2026-12-19",
+      "updatedAt": "2026-12-19T00:18:25+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-filtros-mantas-filtro-conjuntos-bastidor-filtro-sistemas-1",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600309_pliego_de_prescripciones_tecnicas_signed.pdf",
+      "firstSeenAt": "2026-11-30T20:08:10.667Z"
+    },
     {
       "id": "contratos:servicio-limpieza-depositos-cochera-puerta-arganda-metro-madrid-1",
       "source": "contratos",
@@ -677,23 +694,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicios-adecuacion-conservacion-cuartos-salas-tecnicas-0",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600333_pliego_de_prescripciones_tecnicas_signed.pdf",
       "firstSeenAt": "2026-12-16T17:53:26.437Z"
-    },
-    {
-      "id": "contratos:suministro-filtros-mantas-filtro-conjuntos-bastidor-filtro-sistemas-1",
-      "source": "contratos",
-      "title": "Suministro de filtros, mantas filtro y conjuntos bastidor-filtro para los sistemas de climatización y ventilación de las distintas series de material móvil e instalaciones en la red de Metro de Madrid",
-      "summary": "Id licitación: 6012600309;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 424730.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "En plazo",
-      "status": "En plazo",
-      "expediente": "6012600309",
-      "amount": 424730,
-      "deadline": "2026-12-18",
-      "publishedAt": "2026-12-15",
-      "updatedAt": "2026-12-15T11:14:20+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-filtros-mantas-filtro-conjuntos-bastidor-filtro-sistemas-1",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600309_pliego_de_prescripciones_tecnicas_signed.pdf",
-      "firstSeenAt": "2026-11-30T20:08:10.667Z"
     },
     {
       "id": "contratos:servicio-asistencia-tecnica-asesoramiento-supervision-rams-proyecto-linea-2-ramal",
