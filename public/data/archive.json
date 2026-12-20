@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T13:10:18.352Z",
+  "generatedAt": "2026-12-20T22:14:28.713Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-18",
     "contratos": "2017-02-02 a 2026-12-19",
@@ -8,21 +8,21 @@
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-20T13:10:18.352Z",
+      "checkedAt": "2026-12-20T22:14:28.713Z",
       "ok": true,
-      "partial": false,
-      "message": "22 registros relevantes comprobados",
-      "recordsSeen": 22
+      "partial": true,
+      "message": "6 registros relevantes comprobados; 17 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 6
     },
     "contratos": {
-      "checkedAt": "2026-12-20T13:10:18.352Z",
+      "checkedAt": "2026-12-20T22:14:28.713Z",
       "ok": true,
       "partial": false,
       "message": "11 registros relevantes comprobados",
       "recordsSeen": 11
     },
     "empleo": {
-      "checkedAt": "2026-12-20T13:10:18.352Z",
+      "checkedAt": "2026-12-20T22:14:28.713Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -449,14 +449,14 @@
     {
       "id": "bocm:bocm-20261217-33",
       "source": "bocm",
-      "title": "Adjudicación contrato– Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
-      "summary": "Adjudicación contrato– Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
-      "publicationType": "Adjudicación contrato",
+      "title": "Adjudicación contrato – Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
+      "summary": "Adjudicación contrato – Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
+      "publicationType": "ANUNCIO",
       "publishedAt": "2026-12-17",
       "url": "https://www.bocm.es/bocm-20261217-33",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/17/BOCM-20261217-33.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/17/BOCM-20261217-33.xml?language=es",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/17/BOCM-20261217-33.xml",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ],
