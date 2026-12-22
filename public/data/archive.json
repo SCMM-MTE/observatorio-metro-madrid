@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T16:47:09.868Z",
+  "generatedAt": "2026-12-22T01:16:50.361Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-18",
-    "contratos": "2017-02-02 a 2026-12-21",
+    "contratos": "2017-02-02 a 2026-12-22",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-21T16:47:09.868Z",
+      "checkedAt": "2026-12-22T01:16:50.361Z",
       "ok": true,
-      "partial": true,
-      "message": "12 registros relevantes comprobados; 11 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 12
+      "partial": false,
+      "message": "20 registros relevantes comprobados",
+      "recordsSeen": 20
     },
     "contratos": {
-      "checkedAt": "2026-12-21T16:47:09.868Z",
+      "checkedAt": "2026-12-22T01:16:50.361Z",
       "ok": true,
       "partial": false,
       "message": "12 registros relevantes comprobados",
       "recordsSeen": 12
     },
     "empleo": {
-      "checkedAt": "2026-12-21T16:47:09.868Z",
+      "checkedAt": "2026-12-22T01:16:50.361Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,23 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
+      "source": "contratos",
+      "title": "A/SUM-041720/2026 Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid sito en la Avenida de Asturias 4",
+      "summary": "Id licitación: A/SUM-041720/2026;Órgano de Contratación: Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.;Importe: 1644840.00 EUR;",
+      "issuer": "Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "A/SUM-041720/2026",
+      "amount": 1644840,
+      "deadline": "2026-12-21",
+      "publishedAt": "2026-12-22",
+      "updatedAt": "2026-12-22T00:12:00+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pptp.pdf",
+      "firstSeenAt": "2026-11-17T16:49:41.835Z"
+    },
     {
       "id": "contratos:suministro-sistemas-via-placa-fijacion-directa-tecnologia-adherizada-mantenimiento",
       "source": "contratos",
@@ -2374,23 +2391,6 @@
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
       ]
-    },
-    {
-      "id": "contratos:asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
-      "source": "contratos",
-      "title": "A/SUM-041720/2026 Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid sito en la Avenida de Asturias 4",
-      "summary": "Id licitación: A/SUM-041720/2026;Órgano de Contratación: Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.;Importe: 1644840.00 EUR;",
-      "issuer": "Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.",
-      "publicationType": "En plazo",
-      "status": "En plazo",
-      "expediente": "A/SUM-041720/2026",
-      "amount": 1644840,
-      "deadline": "2026-12-21",
-      "publishedAt": "2026-11-24",
-      "updatedAt": "2026-11-24T15:52:42+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pptp.pdf",
-      "firstSeenAt": "2026-11-17T16:49:41.835Z"
     },
     {
       "id": "contratos:obras-construccion-ampliacion-red-metro-madrid-barrio-valdebebas-tramos-1-2",
