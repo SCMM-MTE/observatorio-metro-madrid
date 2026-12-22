@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T14:53:49.301Z",
+  "generatedAt": "2026-12-22T23:46:03.138Z",
   "coverage": {
-    "bocm": "2009-12-01 a 2026-12-18",
+    "bocm": "2009-12-01 a 2026-12-22",
     "contratos": "2017-02-02 a 2026-12-22",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-22T14:53:49.301Z",
+      "checkedAt": "2026-12-22T23:46:03.138Z",
       "ok": true,
       "partial": true,
-      "message": "1 registros relevantes comprobados; 18 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 1
+      "message": "21 registros relevantes comprobados; 13 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 21
     },
     "contratos": {
-      "checkedAt": "2026-12-22T14:53:49.301Z",
+      "checkedAt": "2026-12-22T23:46:03.138Z",
       "ok": true,
       "partial": false,
-      "message": "15 registros relevantes comprobados",
-      "recordsSeen": 15
+      "message": "13 registros relevantes comprobados",
+      "recordsSeen": 13
     },
     "empleo": {
-      "checkedAt": "2026-12-22T14:53:49.301Z",
+      "checkedAt": "2026-12-22T23:46:03.138Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -282,6 +282,19 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pptp.pdf",
       "firstSeenAt": "2026-11-17T16:49:41.835Z"
+    },
+    {
+      "id": "bocm:bocm-20261222-35",
+      "source": "bocm",
+      "title": "Adjudicación contrato– Anuncio de 17 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de mantenimiento integral de 460 pupitres de control de peaje” (Expediente 6012600218)",
+      "summary": "Adjudicación contrato– Anuncio de 17 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de mantenimiento integral de 460 pupitres de control de peaje” (Expediente 6012600218)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
+      "publishedAt": "2026-12-22",
+      "url": "https://www.bocm.es/bocm-20261222-35",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-35.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-35.xml?language=es",
+      "firstSeenAt": "2026-12-22T23:46:03.138Z"
     },
     {
       "id": "contratos:suministro-sistemas-via-placa-fijacion-directa-tecnologia-adherizada-mantenimiento",
