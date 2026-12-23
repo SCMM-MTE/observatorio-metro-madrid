@@ -1,33 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T14:45:38.767Z",
+  "generatedAt": "2026-12-23T23:42:09.074Z",
   "coverage": {
-    "bocm": "2009-12-01 a 2026-12-22",
-    "contratos": "2017-02-02 a 2026-12-23",
+    "bocm": "2009-12-01 a 2026-12-23",
+    "contratos": "2017-02-02 a 2026-12-24",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-23T14:45:38.767Z",
-      "ok": false,
-      "message": "Error de consulta: fallaron RSS y buscador reciente: BOCM-20261221305.xml: No se pudo consultar https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/21/BOCM-20261221305.xml?language=es: UND_ERR_CONNECT_TIMEOUT | BOCM-2026",
-      "recordsSeen": 0
-    },
-    "contratos": {
-      "checkedAt": "2026-12-23T14:45:38.767Z",
+      "checkedAt": "2026-12-23T23:42:09.074Z",
       "ok": true,
       "partial": true,
-      "message": "3 registros relevantes comprobados; 2 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 3
+      "message": "22 registros relevantes comprobados; 11 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 22
+    },
+    "contratos": {
+      "checkedAt": "2026-12-23T23:42:09.074Z",
+      "ok": true,
+      "partial": false,
+      "message": "7 registros relevantes comprobados",
+      "recordsSeen": 7
     },
     "empleo": {
-      "checkedAt": "2026-12-23T14:45:38.767Z",
-      "ok": false,
-      "message": "Error de consulta: El portal de Empleo Metro ha rechazado temporalmente la consulta automatizada",
+      "checkedAt": "2026-12-23T23:42:09.074Z",
+      "ok": true,
+      "partial": true,
+      "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
       "recordsSeen": 0
     }
   },
   "items": [
+    {
+      "id": "contratos:servicio-reparacion-equipos-radiocomunicaciones-tetra-0",
+      "source": "contratos",
+      "title": "Servicio de reparación de equipos de radiocomunicaciones TETRA",
+      "summary": "Id licitación: 6012600306;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 230160.11 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600306",
+      "amount": 230160.11,
+      "deadline": "2026-12-23",
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T00:17:18+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-reparacion-equipos-radiocomunicaciones-tetra-0",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600306_ppt_y_anexo_confidencial_signed.pdf",
+      "firstSeenAt": "2026-11-30T20:08:10.667Z"
+    },
     {
       "id": "contratos:obras-renovacion-sistema-control-accesos-ccaa-metro-madrid-varias-lineas-red-metro",
       "source": "contratos",
@@ -80,6 +99,70 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-04/6012500105_ppt_signed.pdf"
     },
     {
+      "id": "contratos:suministro-varios-repuestos-conexion-electrica-mantenimiento-material-movil-metro",
+      "source": "contratos",
+      "title": "Suministro de varios repuestos de conexión eléctrica para el mantenimiento del material móvil de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Adjudicada",
+      "status": "Adjudicada",
+      "expediente": "6012600236",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T10:31:48+02:00",
+      "deadline": "2026-09-18",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-varios-repuestos-conexion-electrica-mantenimiento-material-movil-metro",
+      "firstSeenAt": "2026-09-01T10:00:16.000Z",
+      "summary": "Id licitación: 6012600236;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 71200.00 EUR;",
+      "amount": 71200,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600236_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-retirada-amianto-material-movil-equipos-taller-trabajo-0",
+      "source": "contratos",
+      "title": "Servicio de retirada de amianto del material móvil y equipos de taller y trabajo",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012500358",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T10:29:10+02:00",
+      "deadline": "2026-01-22",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-retirada-amianto-material-movil-equipos-taller-trabajo-0",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012500358;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1681499.87 EUR;",
+      "amount": 1681499.87,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-12/6012500358_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-mantenimiento-integral-1468-pasos-canceladoras",
+      "source": "contratos",
+      "title": "Servicio de mantenimiento integral de 1.468 pasos y canceladoras.",
+      "summary": "Id licitación: 6012500294;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 8124531.63 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012500294",
+      "amount": 8124531.63,
+      "deadline": "2025-11-06",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T10:25:49+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-1468-pasos-canceladoras",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-10/6012500294_ppt_signed.pdf",
+      "firstSeenAt": "2026-08-05T07:48:11.952Z"
+    },
+    {
+      "id": "bocm:bocm-20261223-28",
+      "source": "bocm",
+      "title": "Formalización contrato– Anuncio de 15 de diciembre de 2026, de formalización del contrato titulado “Servicio de retirada de amianto del material móvil y equipos de taller y trabajo” (Expediente 6012500358) - (Contrato 7226000688)",
+      "summary": "Formalización contrato– Anuncio de 15 de diciembre de 2026, de formalización del contrato titulado “Servicio de retirada de amianto del material móvil y equipos de taller y trabajo” (Expediente 6012500358) - (Contrato 7226000688)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
+      "publishedAt": "2026-12-23",
+      "url": "https://www.bocm.es/bocm-20261223-28",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/23/BOCM-20261223-28.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/23/BOCM-20261223-28.xml?language=es",
+      "firstSeenAt": "2026-12-23T23:42:09.074Z"
+    },
+    {
       "id": "contratos:diseno-personalizado-produccion-suministro-regalos-visitas-institucionales",
       "source": "contratos",
       "title": "Diseño personalizado, producción y suministro de regalos visitas institucionales Aulametro",
@@ -129,23 +212,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-prevencion-control-legionelosis-recintos-dependencias-metro-madrid-1",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600313_ppt_y_anexo_i_confidencial_signed.pdf",
       "firstSeenAt": "2026-12-03T08:54:32.916Z"
-    },
-    {
-      "id": "contratos:servicio-reparacion-equipos-radiocomunicaciones-tetra-0",
-      "source": "contratos",
-      "title": "Servicio de reparación de equipos de radiocomunicaciones TETRA",
-      "summary": "Id licitación: 6012600306;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 230160.11 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "En plazo",
-      "status": "En plazo",
-      "expediente": "6012600306",
-      "amount": 230160.11,
-      "deadline": "2026-12-23",
-      "publishedAt": "2026-12-22",
-      "updatedAt": "2026-12-22T14:23:01+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-reparacion-equipos-radiocomunicaciones-tetra-0",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600306_ppt_y_anexo_confidencial_signed.pdf",
-      "firstSeenAt": "2026-11-30T20:08:10.667Z"
     },
     {
       "id": "contratos:suministro-montaje-grupos-moto-compresores-tipo-vv120-t-aceite-trenes-serie-2000b",
@@ -779,23 +845,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-06/6012600185_pliego_de_prescripciones_tecnicas_signed.pdf"
     },
     {
-      "id": "contratos:servicio-mantenimiento-integral-1468-pasos-canceladoras",
-      "source": "contratos",
-      "title": "Servicio de mantenimiento integral de 1.468 pasos y canceladoras.",
-      "summary": "Id licitación: 6012500294;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 8124531.63 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012500294",
-      "amount": 8124531.63,
-      "deadline": "2025-11-06",
-      "publishedAt": "2026-12-17",
-      "updatedAt": "2026-12-17T09:55:45+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-1468-pasos-canceladoras",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-10/6012500294_ppt_signed.pdf",
-      "firstSeenAt": "2026-08-05T07:48:11.952Z"
-    },
-    {
       "id": "bocm:bocm-20261217-33",
       "source": "bocm",
       "title": "Adjudicación contrato– Anuncio de 14 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de apoyo al cumplimiento de los requisitos RAMS (Reliability, Availability, Maintainability & Safety) y al mantenimiento del sistema y equipamiento CBTC embarcado en el material móvil de líneas 1 y 6 de Metro de Madrid”. (Expediente 6012600130)",
@@ -941,23 +990,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-preventivo-calibracion-maquina-universal-ensayos-instron-1",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600250_pliego_de_prescripciones_tecnicas.pdf",
       "firstSeenAt": "2026-11-20T16:00:39.061Z"
-    },
-    {
-      "id": "contratos:servicio-retirada-amianto-material-movil-equipos-taller-trabajo-0",
-      "source": "contratos",
-      "title": "Servicio de retirada de amianto del material móvil y equipos de taller y trabajo",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012500358",
-      "publishedAt": "2026-12-16",
-      "updatedAt": "2026-12-16T10:20:24+02:00",
-      "deadline": "2026-01-22",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-retirada-amianto-material-movil-equipos-taller-trabajo-0",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012500358;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1681499.87 EUR;",
-      "amount": 1681499.87,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-12/6012500358_ppt_signed.pdf"
     },
     {
       "id": "contratos:suministro-hilo-cobre-bobinado-motores-traccion",
@@ -1522,23 +1554,6 @@
       "summary": "Id licitación: 6012600179;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1000000.00 EUR;",
       "amount": 1000000,
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-06/6012600179_ppt_signed.pdf"
-    },
-    {
-      "id": "contratos:suministro-varios-repuestos-conexion-electrica-mantenimiento-material-movil-metro",
-      "source": "contratos",
-      "title": "Suministro de varios repuestos de conexión eléctrica para el mantenimiento del material móvil de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600236",
-      "publishedAt": "2026-12-09",
-      "updatedAt": "2026-12-09T10:23:30+02:00",
-      "deadline": "2026-09-18",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-varios-repuestos-conexion-electrica-mantenimiento-material-movil-metro",
-      "firstSeenAt": "2026-09-01T10:00:16.000Z",
-      "summary": "Id licitación: 6012600236;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 71200.00 EUR;",
-      "amount": 71200,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600236_ppt_signed.pdf"
     },
     {
       "id": "bocm:bocm-20261209-26",

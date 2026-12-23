@@ -1,25 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T14:45:38.767Z",
-  "records": 7988,
+  "generatedAt": "2026-12-23T23:42:09.074Z",
+  "records": 7989,
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-23T14:45:38.767Z",
-      "ok": false,
-      "message": "Error de consulta: fallaron RSS y buscador reciente: BOCM-20261221305.xml: No se pudo consultar https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/21/BOCM-20261221305.xml?language=es: UND_ERR_CONNECT_TIMEOUT | BOCM-2026",
-      "recordsSeen": 0
-    },
-    "contratos": {
-      "checkedAt": "2026-12-23T14:45:38.767Z",
+      "checkedAt": "2026-12-23T23:42:09.074Z",
       "ok": true,
       "partial": true,
-      "message": "3 registros relevantes comprobados; 2 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 3
+      "message": "22 registros relevantes comprobados; 11 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 22
+    },
+    "contratos": {
+      "checkedAt": "2026-12-23T23:42:09.074Z",
+      "ok": true,
+      "partial": false,
+      "message": "7 registros relevantes comprobados",
+      "recordsSeen": 7
     },
     "empleo": {
-      "checkedAt": "2026-12-23T14:45:38.767Z",
-      "ok": false,
-      "message": "Error de consulta: El portal de Empleo Metro ha rechazado temporalmente la consulta automatizada",
+      "checkedAt": "2026-12-23T23:42:09.074Z",
+      "ok": true,
+      "partial": true,
+      "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
       "recordsSeen": 0
     }
   }
