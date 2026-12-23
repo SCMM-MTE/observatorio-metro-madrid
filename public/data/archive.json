@@ -1,35 +1,84 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T23:46:03.138Z",
+  "generatedAt": "2026-12-23T14:45:38.767Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-22",
-    "contratos": "2017-02-02 a 2026-12-22",
+    "contratos": "2017-02-02 a 2026-12-23",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-22T23:46:03.138Z",
-      "ok": true,
-      "partial": true,
-      "message": "21 registros relevantes comprobados; 13 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 21
+      "checkedAt": "2026-12-23T14:45:38.767Z",
+      "ok": false,
+      "message": "Error de consulta: fallaron RSS y buscador reciente: BOCM-20261221305.xml: No se pudo consultar https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/21/BOCM-20261221305.xml?language=es: UND_ERR_CONNECT_TIMEOUT | BOCM-2026",
+      "recordsSeen": 0
     },
     "contratos": {
-      "checkedAt": "2026-12-22T23:46:03.138Z",
-      "ok": true,
-      "partial": false,
-      "message": "13 registros relevantes comprobados",
-      "recordsSeen": 13
-    },
-    "empleo": {
-      "checkedAt": "2026-12-22T23:46:03.138Z",
+      "checkedAt": "2026-12-23T14:45:38.767Z",
       "ok": true,
       "partial": true,
-      "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
+      "message": "3 registros relevantes comprobados; 2 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 3
+    },
+    "empleo": {
+      "checkedAt": "2026-12-23T14:45:38.767Z",
+      "ok": false,
+      "message": "Error de consulta: El portal de Empleo Metro ha rechazado temporalmente la consulta automatizada",
       "recordsSeen": 0
     }
   },
   "items": [
+    {
+      "id": "contratos:obras-renovacion-sistema-control-accesos-ccaa-metro-madrid-varias-lineas-red-metro",
+      "source": "contratos",
+      "title": "Obras de renovación del sistema de control de accesos (CCAA) de Metro de Madrid en varias líneas en la red de Metro, cofinanciable al 40% con cargo al Programa Operativo 2021-2027 FEDER de la Comunidad de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012300211",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T15:27:22+02:00",
+      "deadline": "2023-10-09",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-renovacion-sistema-control-accesos-ccaa-metro-madrid-varias-lineas-red-metro",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012300211;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2999027.83 EUR;",
+      "amount": 2999027.83,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2023-07/6012300211_referencia_al_pliego_de_prescripciones_tecnicas_signed.pdf"
+    },
+    {
+      "id": "contratos:obras-plan-reforma-modernizacion-centros-traccion-linea-6-cofinanciable-40-cargo",
+      "source": "contratos",
+      "title": "Obras del plan de reforma y modernización de los centros de tracción de Línea 6, cofinanciable al 40% con cargo al programa operativo 2021-2027 FEDER de la Comunidad de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012100270",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T11:31:55+02:00",
+      "deadline": "2021-12-03",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-plan-reforma-modernizacion-centros-traccion-linea-6-cofinanciable-40-cargo",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012100270;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 36060518.94 EUR;Estado: 2Entransicion",
+      "amount": 36060518.94,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2021-10/6012100270_ppt_lote_1_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-importacion-datos-sistema-informacion-geografica-gis-metro-madrid",
+      "source": "contratos",
+      "title": "Servicio para la importación de datos en el Sistema de Información Geográfica (GIS) de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012500105",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23T11:28:21+02:00",
+      "deadline": "2025-05-06",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-importacion-datos-sistema-informacion-geografica-gis-metro-madrid",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012500105;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 117000.00 EUR;",
+      "amount": 117000,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-04/6012500105_ppt_signed.pdf"
+    },
     {
       "id": "contratos:diseno-personalizado-produccion-suministro-regalos-visitas-institucionales",
       "source": "contratos",
@@ -364,23 +413,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-11/6012500340_pliego_de_prescripciones_tecnicas_signed.pdf"
     },
     {
-      "id": "contratos:servicio-importacion-datos-sistema-informacion-geografica-gis-metro-madrid",
-      "source": "contratos",
-      "title": "Servicio para la importación de datos en el Sistema de Información Geográfica (GIS) de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012500105",
-      "publishedAt": "2026-12-21",
-      "updatedAt": "2026-12-21T12:33:04+02:00",
-      "deadline": "2025-05-06",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-importacion-datos-sistema-informacion-geografica-gis-metro-madrid",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012500105;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 117000.00 EUR;",
-      "amount": 117000,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-04/6012500105_ppt_signed.pdf"
-    },
-    {
       "id": "contratos:obras-adaptacion-estructuras-metalicas-deposito-laguna-d08",
       "source": "contratos",
       "title": "Obras de adaptación de estructuras metálicas en depósito de Laguna-D08",
@@ -695,23 +727,6 @@
       "summary": "Id licitación: 6012500158;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 7776321.59 EUR;",
       "amount": 7776321.59,
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-06/6012500158_pliego_de_prescripciones_tecnicas_signed.pdf"
-    },
-    {
-      "id": "contratos:obras-plan-reforma-modernizacion-centros-traccion-linea-6-cofinanciable-40-cargo",
-      "source": "contratos",
-      "title": "Obras del plan de reforma y modernización de los centros de tracción de Línea 6, cofinanciable al 40% con cargo al programa operativo 2021-2027 FEDER de la Comunidad de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012100270",
-      "publishedAt": "2026-12-17",
-      "updatedAt": "2026-12-17T13:38:01+02:00",
-      "deadline": "2021-12-03",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-plan-reforma-modernizacion-centros-traccion-linea-6-cofinanciable-40-cargo",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012100270;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 36060518.94 EUR;Estado: 2Entransicion",
-      "amount": 36060518.94,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2021-10/6012100270_ppt_lote_1_signed.pdf"
     },
     {
       "id": "contratos:servicio-soporte-mantenimiento-plataforma-scada-venta-peaje",
@@ -18868,20 +18883,6 @@
       "updatedAt": "2025-12-02T08:55:00+02:00",
       "deadline": "2025-07-18",
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-repuestos-sistemas-deteccion-incendios-aspiracion-humos-instalados",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z"
-    },
-    {
-      "id": "contratos:obras-renovacion-sistema-control-accesos-ccaa-metro-madrid-varias-lineas-red-metro",
-      "source": "contratos",
-      "title": "Obras de renovación del sistema de control de accesos (CCAA) de Metro de Madrid en varias líneas en la red de Metro, cofinanciable al 40% con cargo al Programa Operativo 2021-2027 FEDER de la Comunidad de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Convocatoria anunciada a licitación",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012300211",
-      "publishedAt": "2025-12-01",
-      "updatedAt": "2025-12-01T13:42:00+02:00",
-      "deadline": "2023-10-09",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-renovacion-sistema-control-accesos-ccaa-metro-madrid-varias-lineas-red-metro",
       "firstSeenAt": "2026-08-05T08:03:18.389Z"
     },
     {
