@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T23:42:09.074Z",
+  "generatedAt": "2026-12-24T14:46:00.843Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-23",
     "contratos": "2017-02-02 a 2026-12-24",
@@ -8,21 +8,21 @@
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-23T23:42:09.074Z",
+      "checkedAt": "2026-12-24T14:46:00.843Z",
       "ok": true,
       "partial": true,
-      "message": "22 registros relevantes comprobados; 11 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 22
+      "message": "15 registros relevantes comprobados; 10 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 15
     },
     "contratos": {
-      "checkedAt": "2026-12-23T23:42:09.074Z",
+      "checkedAt": "2026-12-24T14:46:00.843Z",
       "ok": true,
       "partial": false,
-      "message": "7 registros relevantes comprobados",
-      "recordsSeen": 7
+      "message": "11 registros relevantes comprobados",
+      "recordsSeen": 11
     },
     "empleo": {
-      "checkedAt": "2026-12-23T23:42:09.074Z",
+      "checkedAt": "2026-12-24T14:46:00.843Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,108 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:servicio-mantenimiento-preventivo-correctivo-vehiculos-industriales-propiedad-0",
+      "source": "contratos",
+      "title": "Servicio de mantenimiento preventivo y correctivo de los vehículos industriales propiedad de Metro de Madrid S.A",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600244",
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T11:46:58+02:00",
+      "deadline": "2026-10-09",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-preventivo-correctivo-vehiculos-industriales-propiedad-0",
+      "firstSeenAt": "2026-09-17T10:23:38.092Z",
+      "summary": "Id licitación: 6012600244;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 133078.00 EUR;",
+      "amount": 133078,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600244_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:suministro-repuestos-reductor-mantenimiento-trenes-material-movil-metro-madrid",
+      "source": "contratos",
+      "title": "Suministro de repuestos del reductor para el mantenimiento de los trenes del material móvil de Metro de Madrid",
+      "summary": "Id licitación: 6012600315;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 121941.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "En plazo",
+      "status": "En plazo",
+      "expediente": "6012600315",
+      "amount": 121941,
+      "deadline": "2027-01-13",
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T09:29:12+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-repuestos-reductor-mantenimiento-trenes-material-movil-metro-madrid",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600315_pliego_de_prescripciones_tecnicas_signed.pdf",
+      "firstSeenAt": "2026-12-10T23:56:56.726Z"
+    },
+    {
+      "id": "contratos:servicio-transporte-autobus-viajeros-afectados-suspensiones-servicio-no-6",
+      "source": "contratos",
+      "title": "Servicio de transporte en autobús para los viajeros afectados por las suspensiones de servicio no programadas en las líneas 7B, 9B y 12 de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600197",
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T09:11:30+02:00",
+      "deadline": "2026-09-30",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-transporte-autobus-viajeros-afectados-suspensiones-servicio-no-6",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012600197;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 177600.00 EUR;",
+      "amount": 177600,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-07/6012600197_pliego_de_prescripciones_tecnicas_signed.pdf"
+    },
+    {
+      "id": "contratos:acuerdo-marco-obras-instalaciones-electricas-baja-tension-proyectos-operativos",
+      "source": "contratos",
+      "title": "Acuerdo marco para obras de instalaciones eléctricas de baja tensión para proyectos operativos y logísticos de Metro de Madrid.",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600243",
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T09:09:20+02:00",
+      "deadline": "2026-10-13",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-obras-instalaciones-electricas-baja-tension-proyectos-operativos",
+      "firstSeenAt": "2026-09-07T09:40:08.024Z",
+      "summary": "Id licitación: 6012600243;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 460000.00 EUR;",
+      "amount": 460000,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600243_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-mantenimiento-integral-824-equipos-instalaciones-climatizacion-ubicados",
+      "source": "contratos",
+      "title": "Servicio de mantenimiento integral de 824 equipos de instalaciones de climatización ubicados en estaciones, recintos y depósitos de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Adjudicada",
+      "status": "Adjudicada",
+      "expediente": "6012600054",
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T08:54:58+02:00",
+      "deadline": "2026-03-25",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-824-equipos-instalaciones-climatizacion-ubicados",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012600054;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 3106264.89 EUR;",
+      "amount": 3106264.89,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-02/6012600054_documento_ref._confidencialidad_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-asistencia-tecnica-obras-implantacion-ascensores-estaciones-tetuan-puente",
+      "source": "contratos",
+      "title": "Servicio de asistencia técnica para las obras de implantación de ascensores en las estaciones de Tetuán, Puente de Vallecas, Carabanchel, Campamento, Ciudad Lineal y Canillejas de las líneas 1 y 5 de Metro de Madrid e implantación de escaleras mecánicas en las estaciones de Prosperidad (línea 4), Estrella (línea 9) y San Blas (línea 7) de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012500040",
+      "publishedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T08:50:08+02:00",
+      "deadline": "2025-03-11",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-asistencia-tecnica-obras-implantacion-ascensores-estaciones-tetuan-puente",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012500040;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1154782.07 EUR;",
+      "amount": 1154782.07,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-02/6012500040_referencia_al_pliego_de_prescripciones_tecnicas_signed.pdf"
+    },
     {
       "id": "contratos:servicio-reparacion-equipos-radiocomunicaciones-tetra-0",
       "source": "contratos",
@@ -1305,23 +1407,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600249_pliego_de_prescripciones_tecnicas.pdf"
     },
     {
-      "id": "contratos:suministro-repuestos-reductor-mantenimiento-trenes-material-movil-metro-madrid",
-      "source": "contratos",
-      "title": "Suministro de repuestos del reductor para el mantenimiento de los trenes del material móvil de Metro de Madrid",
-      "summary": "Id licitación: 6012600315;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 121941.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "En plazo",
-      "status": "En plazo",
-      "expediente": "6012600315",
-      "amount": 121941,
-      "deadline": "2027-01-13",
-      "publishedAt": "2026-12-10",
-      "updatedAt": "2026-12-10T09:47:13+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-repuestos-reductor-mantenimiento-trenes-material-movil-metro-madrid",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600315_pliego_de_prescripciones_tecnicas_signed.pdf",
-      "firstSeenAt": "2026-12-10T23:56:56.726Z"
-    },
-    {
       "id": "bocm:bocm-20261210-28",
       "source": "bocm",
       "title": "Convocatoria contrato– Anuncio de 4 de diciembre de 2026, por el que se convoca la licitación para la contratación del servicio de limpieza de los depósitos y cochera Puerta de Arganda de Metro de Madrid (Expediente 6012600322)",
@@ -1655,23 +1740,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-consultoria-actualizacion-valor-activo-inmovilizado-material-gestionado",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600317_ppt_signed.pdf",
       "firstSeenAt": "2026-12-04T21:26:58.963Z"
-    },
-    {
-      "id": "contratos:servicio-mantenimiento-preventivo-correctivo-vehiculos-industriales-propiedad-0",
-      "source": "contratos",
-      "title": "Servicio de mantenimiento preventivo y correctivo de los vehículos industriales propiedad de Metro de Madrid S.A",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012600244",
-      "publishedAt": "2026-12-04",
-      "updatedAt": "2026-12-04T12:58:53+02:00",
-      "deadline": "2026-10-09",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-preventivo-correctivo-vehiculos-industriales-propiedad-0",
-      "firstSeenAt": "2026-09-17T10:23:38.092Z",
-      "summary": "Id licitación: 6012600244;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 133078.00 EUR;",
-      "amount": 133078,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600244_ppt_signed.pdf"
     },
     {
       "id": "contratos:obra-actualizacion-sistema-senalizacion-cbtc-automatizacion-deposito-laguna-linea",
@@ -2871,23 +2939,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-04/6012500113_documento_ref._confidencialidad_signed.pdf"
     },
     {
-      "id": "contratos:servicio-mantenimiento-integral-824-equipos-instalaciones-climatizacion-ubicados",
-      "source": "contratos",
-      "title": "Servicio de mantenimiento integral de 824 equipos de instalaciones de climatización ubicados en estaciones, recintos y depósitos de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Adjudicada",
-      "status": "Adjudicada",
-      "expediente": "6012600054",
-      "publishedAt": "2026-11-19",
-      "updatedAt": "2026-11-19T13:08:03+02:00",
-      "deadline": "2026-03-25",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-824-equipos-instalaciones-climatizacion-ubicados",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012600054;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 3106264.89 EUR;",
-      "amount": 3106264.89,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-02/6012600054_documento_ref._confidencialidad_signed.pdf"
-    },
-    {
       "id": "contratos:suministro-mantenimiento-licencias-base-datos-oracle-productos-sap",
       "source": "contratos",
       "title": "Suministro para el mantenimiento de licencias de base de datos Oracle para productos SAP",
@@ -3839,23 +3890,6 @@
       ]
     },
     {
-      "id": "contratos:acuerdo-marco-obras-instalaciones-electricas-baja-tension-proyectos-operativos",
-      "source": "contratos",
-      "title": "Acuerdo marco para obras de instalaciones eléctricas de baja tensión para proyectos operativos y logísticos de Metro de Madrid.",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600243",
-      "publishedAt": "2026-10-23",
-      "updatedAt": "2026-10-23T13:01:10+02:00",
-      "deadline": "2026-10-13",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-obras-instalaciones-electricas-baja-tension-proyectos-operativos",
-      "firstSeenAt": "2026-09-07T09:40:08.024Z",
-      "summary": "Id licitación: 6012600243;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 460000.00 EUR;",
-      "amount": 460000,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600243_ppt_signed.pdf"
-    },
-    {
       "id": "bocm:bocm-20261023-29",
       "source": "bocm",
       "title": "Formalización contrato – Resolución de 13 de octubre de 2026, de la Secretaría General Técnica de la Consejería de Vivienda, Transportes e Infraestructuras, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del contrato de “Obras de ejecución de instalaciones para la ampliación de la línea 11 de Metro de Madrid. Tramo: Plaza Elíptica-Conde de Casal”",
@@ -4005,23 +4039,6 @@
       ]
     },
     {
-      "id": "contratos:servicio-asistencia-tecnica-obras-implantacion-ascensores-estaciones-tetuan-puente",
-      "source": "contratos",
-      "title": "Servicio de asistencia técnica para las obras de implantación de ascensores en las estaciones de Tetuán, Puente de Vallecas, Carabanchel, Campamento, Ciudad Lineal y Canillejas de las líneas 1 y 5 de Metro de Madrid e implantación de escaleras mecánicas en las estaciones de Prosperidad (línea 4), Estrella (línea 9) y San Blas (línea 7) de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012500040",
-      "publishedAt": "2026-10-16",
-      "updatedAt": "2026-10-16T13:48:46+02:00",
-      "deadline": "2025-03-11",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-asistencia-tecnica-obras-implantacion-ascensores-estaciones-tetuan-puente",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012500040;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1154782.07 EUR;",
-      "amount": 1154782.07,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-02/6012500040_referencia_al_pliego_de_prescripciones_tecnicas_signed.pdf"
-    },
-    {
       "id": "empleo:tecnicoa-en-el-servicio-de-integracion-de-sistemas-del-area-de-comunicaciones-y-tecnologias-de-la-informacion-2026-1tamsispla",
       "source": "empleo",
       "title": "Técnico/a en el Servicio de Integración de Sistemas del Área de Comunicaciones y Tecnologías de la Información (2026-1TAMSISPLA)",
@@ -4122,23 +4139,6 @@
       "summary": "Id licitación: 6012600240;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 456766.60 EUR;",
       "amount": 456766.6,
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600240_ppt_signed.pdf"
-    },
-    {
-      "id": "contratos:servicio-transporte-autobus-viajeros-afectados-suspensiones-servicio-no-6",
-      "source": "contratos",
-      "title": "Servicio de transporte en autobús para los viajeros afectados por las suspensiones de servicio no programadas en las líneas 7B, 9B y 12 de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600197",
-      "publishedAt": "2026-10-14",
-      "updatedAt": "2026-10-14T12:29:52+02:00",
-      "deadline": "2026-09-30",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-transporte-autobus-viajeros-afectados-suspensiones-servicio-no-6",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012600197;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 177600.00 EUR;",
-      "amount": 177600,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-07/6012600197_pliego_de_prescripciones_tecnicas_signed.pdf"
     },
     {
       "id": "contratos:suministro-plataformas-elevadoras-moviles-tijera-articuladas-metro-madrid",
