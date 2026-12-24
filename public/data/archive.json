@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T14:46:00.843Z",
+  "generatedAt": "2026-12-24T23:24:34.942Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-23",
     "contratos": "2017-02-02 a 2026-12-24",
@@ -8,21 +8,21 @@
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-24T14:46:00.843Z",
+      "checkedAt": "2026-12-24T23:24:34.942Z",
       "ok": true,
       "partial": true,
-      "message": "15 registros relevantes comprobados; 10 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 15
+      "message": "16 registros relevantes comprobados; 12 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 16
     },
     "contratos": {
-      "checkedAt": "2026-12-24T14:46:00.843Z",
+      "checkedAt": "2026-12-24T23:24:34.942Z",
       "ok": true,
       "partial": false,
-      "message": "11 registros relevantes comprobados",
-      "recordsSeen": 11
+      "message": "10 registros relevantes comprobados",
+      "recordsSeen": 10
     },
     "empleo": {
-      "checkedAt": "2026-12-24T14:46:00.843Z",
+      "checkedAt": "2026-12-24T23:24:34.942Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -1643,14 +1643,14 @@
     {
       "id": "bocm:bocm-20261209-26",
       "source": "bocm",
-      "title": "Convocatoria contrato– Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del suministro y mantenimiento integral de carretillas elevadoras y apiladoras para las instalaciones de Metro de Madrid (Expediente 6012600310)",
-      "summary": "Convocatoria contrato– Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del suministro y mantenimiento integral de carretillas elevadoras y apiladoras para las instalaciones de Metro de Madrid (Expediente 6012600310)",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
-      "publicationType": "Convocatoria contrato",
+      "title": "Convocatoria contrato – Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del suministro y mantenimiento integral de carretillas elevadoras y apiladoras para las instalaciones de Metro de Madrid (Expediente 6012600310)",
+      "summary": "Convocatoria contrato – Anuncio de 1 de diciembre de 2026, por el que se convoca la licitación para la contratación del suministro y mantenimiento integral de carretillas elevadoras y apiladoras para las instalaciones de Metro de Madrid (Expediente 6012600310)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
+      "publicationType": "ANUNCIO",
       "publishedAt": "2026-12-09",
       "url": "https://www.bocm.es/bocm-20261209-26",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-26.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-26.xml?language=es",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-26.xml",
       "firstSeenAt": "2026-12-09T22:16:17.958Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
