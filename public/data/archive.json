@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T02:17:34.203Z",
+  "generatedAt": "2026-12-29T15:43:15.291Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-28",
-    "contratos": "2017-02-02 a 2026-12-28",
+    "contratos": "2017-02-02 a 2026-12-29",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-29T02:17:34.203Z",
+      "checkedAt": "2026-12-29T15:43:15.291Z",
       "ok": true,
-      "partial": false,
-      "message": "14 registros relevantes comprobados",
-      "recordsSeen": 14
+      "partial": true,
+      "message": "2 registros relevantes comprobados; 16 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 2
     },
     "contratos": {
-      "checkedAt": "2026-12-29T02:17:34.203Z",
+      "checkedAt": "2026-12-29T15:43:15.291Z",
       "ok": true,
       "partial": false,
       "message": "8 registros relevantes comprobados",
       "recordsSeen": 8
     },
     "empleo": {
-      "checkedAt": "2026-12-29T02:17:34.203Z",
+      "checkedAt": "2026-12-29T15:43:15.291Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,141 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:suministro-repuestos-inmovilizado-proveedor-siemens-mobility-slu-trenes-serie-3000",
+      "source": "contratos",
+      "title": "Suministro de repuestos de inmovilizado del proveedor Siemens Mobility, S.L.U. para los trenes de la serie 3000 del material móvil de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012500249",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T14:00:05+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-repuestos-inmovilizado-proveedor-siemens-mobility-slu-trenes-serie-3000",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012500249;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 362000.00 EUR;",
+      "amount": 362000,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-12/6012500249_pliego_de_prescripciones_tecnicas.pdf"
+    },
+    {
+      "id": "contratos:asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
+      "source": "contratos",
+      "title": "A/SUM-041720/2026 Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid sito en la Avenida de Asturias 4",
+      "summary": "Id licitación: A/SUM-041720/2026;Órgano de Contratación: Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.;Importe: 1644840.00 EUR;",
+      "issuer": "Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "A/SUM-041720/2026",
+      "amount": 1644840,
+      "deadline": "2026-12-21",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T13:32:38+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pptp.pdf",
+      "firstSeenAt": "2026-11-17T16:49:41.835Z"
+    },
+    {
+      "id": "contratos:suministro-diversos-aceites-grasas-lubricacion-pestanas-carriles-equipos-metro",
+      "source": "contratos",
+      "title": "Suministro de diversos aceites y grasas para la lubricación de pestañas, carriles y equipos en Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012400234",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T13:26:40+02:00",
+      "deadline": "2024-07-03",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-diversos-aceites-grasas-lubricacion-pestanas-carriles-equipos-metro",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012400234;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 83160.00 EUR;",
+      "amount": 83160,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-06/6012400234_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:obras-implantacion-ascensores-estaciones-tetuan-puente-vallecas-carabanchel",
+      "source": "contratos",
+      "title": "Obras de implantación de ascensores en las estaciones de Tetuán, Puente de Vallecas, Carabanchel, Campamento, Ciudad Lineal y Canillejas de las Líneas 1 y 5 de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012400331",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T11:29:41+02:00",
+      "deadline": "2024-10-24",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-implantacion-ascensores-estaciones-tetuan-puente-vallecas-carabanchel",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012400331;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 17203274.39 EUR;",
+      "amount": 17203274.39,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-09/6012400331_pcp_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-mantenimiento-integral-565-ascensores",
+      "source": "contratos",
+      "title": "Servicio de mantenimiento integral de 565 ascensores",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012300138",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T11:12:14+02:00",
+      "deadline": "2023-06-26",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-565-ascensores",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012300138;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 8973723.60 EUR;",
+      "amount": 8973723.6,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2023-05/6012300138_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:servicio-trabajos-auxiliares-reparacion-mantenimiento-instalaciones-proteccion-0",
+      "source": "contratos",
+      "title": "Servicio de trabajos auxiliares en la reparación y mantenimiento de instalaciones de protección contra incendios de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Adjudicada",
+      "status": "Adjudicada",
+      "expediente": "6012600013",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T09:02:12+02:00",
+      "deadline": "2026-02-24",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-trabajos-auxiliares-reparacion-mantenimiento-instalaciones-proteccion-0",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012600013;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 587235.18 EUR;",
+      "amount": 587235.18,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-01/6012600013_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:acuerdo-marco-servicios-asistencia-tecnica-control-gestion-medioambiental-servicio",
+      "source": "contratos",
+      "title": "Acuerdo marco para servicios de asistencia técnica y control de la gestión medioambiental del servicio de superestructura de vía de Metro de Madrid S.A.",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600181",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T07:58:33+02:00",
+      "deadline": "2026-07-21",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicios-asistencia-tecnica-control-gestion-medioambiental-servicio",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012600181;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2800000.00 EUR;",
+      "amount": 2800000,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-06/6012600181_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:acuerdo-marco-suministro-accesorios-telefonia-movil-metro-madrid-sa",
+      "source": "contratos",
+      "title": "Acuerdo marco para el suministro de accesorios de telefonía móvil para Metro de Madrid, S.A.",
+      "summary": "Id licitación: 6012600343;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 105000.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "En plazo",
+      "status": "En plazo",
+      "expediente": "6012600343",
+      "amount": 105000,
+      "deadline": "2027-01-19",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T07:57:59+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-suministro-accesorios-telefonia-movil-metro-madrid-sa",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600343_ppt_signed.pdf",
+      "firstSeenAt": "2026-12-29T15:43:15.291Z"
+    },
     {
       "id": "contratos:servicio-soporte-tecnico-mantenimiento-infraestructura-hewlett-packard-enterprise",
       "source": "contratos",
@@ -199,15 +334,18 @@
     {
       "id": "bocm:bocm-20261228-31",
       "source": "bocm",
-      "title": "Formalización contrato– Anuncio de 16 de diciembre de 2026, de formalización del contrato titulado “Servicio de pólizas de seguros de responsabilidad civil profesional de Metro de Madrid 2027-2028” (expediente 6012600185) - [Contratos 7226000706 (lote 1) y 7226000707 (lote 2)]",
-      "summary": "Formalización contrato– Anuncio de 16 de diciembre de 2026, de formalización del contrato titulado “Servicio de pólizas de seguros de responsabilidad civil profesional de Metro de Madrid 2027-2028” (expediente 6012600185) - [Contratos 7226000706 (lote 1) y 7226000707 (lote 2)]",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
-      "publicationType": "Formalización contrato",
+      "title": "Formalización contrato – Anuncio de 16 de diciembre de 2026, de formalización del contrato titulado “Servicio de pólizas de seguros de responsabilidad civil profesional de Metro de Madrid 2027-2028” (expediente 6012600185) - [Contratos 7226000706 (lote 1) y 7226000707 (lote 2)]",
+      "summary": "Formalización contrato – Anuncio de 16 de diciembre de 2026, de formalización del contrato titulado “Servicio de pólizas de seguros de responsabilidad civil profesional de Metro de Madrid 2027-2028” (expediente 6012600185) - [Contratos 7226000706 (lote 1) y 7226000707 (lote 2)]",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
+      "publicationType": "ANUNCIO",
       "publishedAt": "2026-12-28",
       "url": "https://www.bocm.es/bocm-20261228-31",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/28/BOCM-20261228-31.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/28/BOCM-20261228-31.xml?language=es",
-      "firstSeenAt": "2026-12-29T02:17:34.203Z"
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/28/BOCM-20261228-31.xml",
+      "firstSeenAt": "2026-12-29T02:17:34.203Z",
+      "tags": [
+        "I. COMUNIDAD DE MADRID · D) Anuncios"
+      ]
     },
     {
       "id": "bocm:bocm-20261228-32",
@@ -653,23 +791,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-ayuda-asistencia-soporte-nivel-2-plataforma-servidores-windows",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600262_ppt_signed.pdf",
       "firstSeenAt": "2026-10-09T06:38:52.473Z"
-    },
-    {
-      "id": "contratos:asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
-      "source": "contratos",
-      "title": "A/SUM-041720/2026 Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid sito en la Avenida de Asturias 4",
-      "summary": "Id licitación: A/SUM-041720/2026;Órgano de Contratación: Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.;Importe: 1644840.00 EUR;",
-      "issuer": "Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "A/SUM-041720/2026",
-      "amount": 1644840,
-      "deadline": "2026-12-21",
-      "publishedAt": "2026-12-22",
-      "updatedAt": "2026-12-22T00:12:00+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pptp.pdf",
-      "firstSeenAt": "2026-11-17T16:49:41.835Z"
     },
     {
       "id": "bocm:bocm-20261222-35",
@@ -1377,23 +1498,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600217_ppt_signed.pdf"
     },
     {
-      "id": "contratos:obras-implantacion-ascensores-estaciones-tetuan-puente-vallecas-carabanchel",
-      "source": "contratos",
-      "title": "Obras de implantación de ascensores en las estaciones de Tetuán, Puente de Vallecas, Carabanchel, Campamento, Ciudad Lineal y Canillejas de las Líneas 1 y 5 de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012400331",
-      "publishedAt": "2026-12-14",
-      "updatedAt": "2026-12-14T12:53:04+02:00",
-      "deadline": "2024-10-24",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/obras-implantacion-ascensores-estaciones-tetuan-puente-vallecas-carabanchel",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012400331;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 17203274.39 EUR;",
-      "amount": 17203274.39,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-09/6012400331_pcp_signed.pdf"
-    },
-    {
       "id": "contratos:servicio-apoyo-mantenimiento-soporte-tecnico-control-medida-proteccion-1",
       "source": "contratos",
       "title": "Servicio de apoyo al mantenimiento y soporte técnico al control, medida y protección de instalaciones de energía",
@@ -1460,23 +1564,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-medico-especialidad-cirugia-ortopedica-traumatologia-cot-3",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/6012600259_ppt_signed.pdf",
       "firstSeenAt": "2026-10-09T06:38:52.473Z"
-    },
-    {
-      "id": "contratos:suministro-diversos-aceites-grasas-lubricacion-pestanas-carriles-equipos-metro",
-      "source": "contratos",
-      "title": "Suministro de diversos aceites y grasas para la lubricación de pestañas, carriles y equipos en Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Resuelta / Finalizada",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012400234",
-      "publishedAt": "2026-12-11",
-      "updatedAt": "2026-12-11T11:17:45+02:00",
-      "deadline": "2024-07-03",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-diversos-aceites-grasas-lubricacion-pestanas-carriles-equipos-metro",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012400234;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 83160.00 EUR;",
-      "amount": 83160,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2024-06/6012400234_ppt_signed.pdf"
     },
     {
       "id": "contratos:servicio-soporte-tecnico-mantenimiento-infraestructura-tecnologica-centro-1",
@@ -1928,23 +2015,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicios-topograficos-servicio-superestructura-via-metro-madrid-0",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-01/6012600020_pliego_de_prescripciones_tecnicas_signed.pdf",
       "firstSeenAt": "2026-08-05T07:48:11.952Z"
-    },
-    {
-      "id": "contratos:servicio-trabajos-auxiliares-reparacion-mantenimiento-instalaciones-proteccion-0",
-      "source": "contratos",
-      "title": "Servicio de trabajos auxiliares en la reparación y mantenimiento de instalaciones de protección contra incendios de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Adjudicada",
-      "status": "Adjudicada",
-      "expediente": "6012600013",
-      "publishedAt": "2026-12-04",
-      "updatedAt": "2026-12-04T11:25:50+02:00",
-      "deadline": "2026-02-24",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-trabajos-auxiliares-reparacion-mantenimiento-instalaciones-proteccion-0",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012600013;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 587235.18 EUR;",
-      "amount": 587235.18,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-01/6012600013_ppt_signed.pdf"
     },
     {
       "id": "contratos:servicio-reacondicionamiento-instalacion-puerta-deslizante-cancela-5-estacion",
@@ -2776,23 +2846,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-frotadores-cola-milano-mantenimiento-pantografos-montados-serie-2000-0",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-08/6012600230_ppt_signed.pdf",
       "firstSeenAt": "2026-08-21T05:08:16.465Z"
-    },
-    {
-      "id": "contratos:acuerdo-marco-servicios-asistencia-tecnica-control-gestion-medioambiental-servicio",
-      "source": "contratos",
-      "title": "Acuerdo marco para servicios de asistencia técnica y control de la gestión medioambiental del servicio de superestructura de vía de Metro de Madrid S.A.",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Adjudicada",
-      "status": "Adjudicada",
-      "expediente": "6012600181",
-      "publishedAt": "2026-11-24",
-      "updatedAt": "2026-11-24T10:11:00+02:00",
-      "deadline": "2026-07-21",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicios-asistencia-tecnica-control-gestion-medioambiental-servicio",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012600181;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2800000.00 EUR;",
-      "amount": 2800000,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-06/6012600181_ppt_signed.pdf"
     },
     {
       "id": "contratos:acuerdo-marco-suministro-productos-iluminacion-cables-electricos-mantenimiento",
@@ -11470,20 +11523,6 @@
       "firstSeenAt": "2026-08-05T10:14:22.549Z"
     },
     {
-      "id": "contratos:servicio-mantenimiento-integral-565-ascensores",
-      "source": "contratos",
-      "title": "Servicio de mantenimiento integral de 565 ascensores",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Convocatoria anunciada a licitación",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012300138",
-      "publishedAt": "2026-05-14",
-      "updatedAt": "2026-05-14T14:15:00+02:00",
-      "deadline": "2023-06-26",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-565-ascensores",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z"
-    },
-    {
       "id": "contratos:servicio-reparacion-equipos-plantas-energia-fabricante-enertel",
       "source": "contratos",
       "title": "Servicio de reparación de equipos de plantas de energía del fabricante Enertel",
@@ -16792,19 +16831,6 @@
       "updatedAt": "2026-02-04T09:13:00+02:00",
       "deadline": "2026-01-08",
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-revision-autoclave",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z"
-    },
-    {
-      "id": "contratos:suministro-repuestos-inmovilizado-proveedor-siemens-mobility-slu-trenes-serie-3000",
-      "source": "contratos",
-      "title": "Suministro de repuestos de inmovilizado del proveedor Siemens Mobility, S.L.U. para los trenes de la serie 3000 del material móvil de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Contratos adjudicados por procedimientos sin publicidad",
-      "status": "Resuelta / Finalizada",
-      "expediente": "6012500249",
-      "publishedAt": "2026-02-04",
-      "updatedAt": "2026-02-04T08:34:00+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-repuestos-inmovilizado-proveedor-siemens-mobility-slu-trenes-serie-3000",
       "firstSeenAt": "2026-08-05T08:03:18.389Z"
     },
     {
