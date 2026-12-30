@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T15:43:15.291Z",
+  "generatedAt": "2026-12-30T00:21:01.423Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-28",
     "contratos": "2017-02-02 a 2026-12-29",
@@ -8,21 +8,21 @@
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-29T15:43:15.291Z",
+      "checkedAt": "2026-12-30T00:21:01.423Z",
       "ok": true,
       "partial": true,
-      "message": "2 registros relevantes comprobados; 16 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 2
+      "message": "9 registros relevantes comprobados; 10 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 9
     },
     "contratos": {
-      "checkedAt": "2026-12-29T15:43:15.291Z",
+      "checkedAt": "2026-12-30T00:21:01.423Z",
       "ok": true,
       "partial": false,
-      "message": "8 registros relevantes comprobados",
-      "recordsSeen": 8
+      "message": "6 registros relevantes comprobados",
+      "recordsSeen": 6
     },
     "empleo": {
-      "checkedAt": "2026-12-29T15:43:15.291Z",
+      "checkedAt": "2026-12-30T00:21:01.423Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -334,14 +334,14 @@
     {
       "id": "bocm:bocm-20261228-31",
       "source": "bocm",
-      "title": "Formalización contrato – Anuncio de 16 de diciembre de 2026, de formalización del contrato titulado “Servicio de pólizas de seguros de responsabilidad civil profesional de Metro de Madrid 2027-2028” (expediente 6012600185) - [Contratos 7226000706 (lote 1) y 7226000707 (lote 2)]",
-      "summary": "Formalización contrato – Anuncio de 16 de diciembre de 2026, de formalización del contrato titulado “Servicio de pólizas de seguros de responsabilidad civil profesional de Metro de Madrid 2027-2028” (expediente 6012600185) - [Contratos 7226000706 (lote 1) y 7226000707 (lote 2)]",
-      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
-      "publicationType": "ANUNCIO",
+      "title": "Formalización contrato– Anuncio de 16 de diciembre de 2026, de formalización del contrato titulado “Servicio de pólizas de seguros de responsabilidad civil profesional de Metro de Madrid 2027-2028” (expediente 6012600185) - [Contratos 7226000706 (lote 1) y 7226000707 (lote 2)]",
+      "summary": "Formalización contrato– Anuncio de 16 de diciembre de 2026, de formalización del contrato titulado “Servicio de pólizas de seguros de responsabilidad civil profesional de Metro de Madrid 2027-2028” (expediente 6012600185) - [Contratos 7226000706 (lote 1) y 7226000707 (lote 2)]",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
       "publishedAt": "2026-12-28",
       "url": "https://www.bocm.es/bocm-20261228-31",
       "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/28/BOCM-20261228-31.PDF",
-      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/28/BOCM-20261228-31.xml",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/28/BOCM-20261228-31.xml?language=es",
       "firstSeenAt": "2026-12-29T02:17:34.203Z",
       "tags": [
         "I. COMUNIDAD DE MADRID · D) Anuncios"
