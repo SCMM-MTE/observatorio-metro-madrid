@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T00:21:01.423Z",
+  "generatedAt": "2026-12-30T14:58:30.177Z",
   "coverage": {
     "bocm": "2009-12-01 a 2026-12-28",
-    "contratos": "2017-02-02 a 2026-12-29",
+    "contratos": "2017-02-02 a 2026-12-30",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-30T00:21:01.423Z",
+      "checkedAt": "2026-12-30T14:58:30.177Z",
       "ok": true,
       "partial": true,
-      "message": "9 registros relevantes comprobados; 10 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 9
+      "message": "Consulta parcial sin registros; 19 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 0
     },
     "contratos": {
-      "checkedAt": "2026-12-30T00:21:01.423Z",
+      "checkedAt": "2026-12-30T14:58:30.177Z",
       "ok": true,
       "partial": false,
-      "message": "6 registros relevantes comprobados",
-      "recordsSeen": 6
+      "message": "7 registros relevantes comprobados",
+      "recordsSeen": 7
     },
     "empleo": {
-      "checkedAt": "2026-12-30T00:21:01.423Z",
+      "checkedAt": "2026-12-30T14:58:30.177Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -30,6 +30,121 @@
     }
   },
   "items": [
+    {
+      "id": "contratos:servicio-telematica-vehiculos-automoviles-metro-madrid-0",
+      "source": "contratos",
+      "title": "Servicio de telemática de vehículos automóviles de Metro de Madrid",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Pendiente de adjudicación",
+      "status": "Pendiente de adjudicación",
+      "expediente": "6012600248",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T10:15:14+02:00",
+      "deadline": "2026-10-21",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-telematica-vehiculos-automoviles-metro-madrid-0",
+      "firstSeenAt": "2026-09-18T11:06:38.633Z",
+      "summary": "Id licitación: 6012600248;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 271108.99 EUR;",
+      "amount": 271108.99,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600248_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:acuerdo-marco-suministro-repuestos-originales-fabricante-hubner-gmbh-co",
+      "source": "contratos",
+      "title": "Acuerdo marco para el suministro de repuestos originales del fabricante Hübner GMBH & Co. para el mantenimiento de los pasillos de intercomunicación y ventanas de los vehículos del material móvil de Metro de Madrid",
+      "summary": "Id licitación: 6012600285;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2450000.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Adjudicada",
+      "status": "Adjudicada",
+      "expediente": "6012600285",
+      "amount": 2450000,
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T09:20:03+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-suministro-repuestos-originales-fabricante-hubner-gmbh-co",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600285_ppt.pdf",
+      "firstSeenAt": "2026-12-28T17:39:09.058Z"
+    },
+    {
+      "id": "contratos:suministro-mantenimiento-licencias-modulos-software-ptv-visum-2027-2029",
+      "source": "contratos",
+      "title": "Suministro de mantenimiento de licencias y módulos del software PTV VISUM 2027-2029",
+      "summary": "Id licitación: 6012600176;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 29796.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600176",
+      "amount": 29796,
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T09:13:41+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-mantenimiento-licencias-modulos-software-ptv-visum-2027-2029",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600176_pliego_de_prescripciones_tecnicas.pdf",
+      "firstSeenAt": "2026-12-10T23:56:56.726Z"
+    },
+    {
+      "id": "contratos:suministro-sustitucion-nuevas-baterias-condensadoras-evaporadoras-equipos-aire",
+      "source": "contratos",
+      "title": "Suministro y sustitución de nuevas baterías condensadoras y evaporadoras en equipos de aire acondicionado de sala en material móvil de la serie 2000 CBTC que circula por la línea 1 de Metro de Madrid S.A.",
+      "summary": "Id licitación: 6012600277;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2822400.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600277",
+      "amount": 2822400,
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T09:04:24+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-sustitucion-nuevas-baterias-condensadoras-evaporadoras-equipos-aire",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600277_pliego_de_prescripciones_tecnicas.pdf",
+      "firstSeenAt": "2026-11-27T17:23:51.233Z"
+    },
+    {
+      "id": "contratos:servicio-poliza-seguro-responsabilidad-civil-administradores-directivos-rc-do-2027",
+      "source": "contratos",
+      "title": "Servicio de póliza del seguro de responsabilidad civil de administradores y directivos (RC D&O) 2027-2028",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600200",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T08:50:42+02:00",
+      "deadline": "2026-10-06",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-poliza-seguro-responsabilidad-civil-administradores-directivos-rc-do-2027",
+      "firstSeenAt": "2026-08-05T08:03:18.389Z",
+      "summary": "Id licitación: 6012600200;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1236057.18 EUR;",
+      "amount": 1236057.18,
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-07/6012600200_ppt_signed.pdf"
+    },
+    {
+      "id": "contratos:soporte-mantenimiento-licencias-productos-bentley-0",
+      "source": "contratos",
+      "title": "Soporte y mantenimiento de licencias de productos BENTLEY",
+      "summary": "Id licitación: 6012600219;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 70747.60 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "Resuelta / Finalizada",
+      "status": "Resuelta / Finalizada",
+      "expediente": "6012600219",
+      "amount": 70747.6,
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T08:45:48+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/soporte-mantenimiento-licencias-productos-bentley-0",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600219_ppt.pdf",
+      "firstSeenAt": "2026-12-30T14:58:30.177Z"
+    },
+    {
+      "id": "contratos:servicio-catering-restauracion-metro-madrid-2",
+      "source": "contratos",
+      "title": "Servicio de catering y restauración de Metro de Madrid",
+      "summary": "Id licitación: 6012600347;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 59950.00 EUR;",
+      "issuer": "Metro de Madrid, S.A.",
+      "publicationType": "En plazo",
+      "status": "En plazo",
+      "expediente": "6012600347",
+      "amount": 59950,
+      "deadline": "2027-01-19",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30T08:42:44+02:00",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-catering-restauracion-metro-madrid-2",
+      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600347_ppt_signed_0.pdf",
+      "firstSeenAt": "2026-12-30T14:58:30.177Z"
+    },
     {
       "id": "contratos:suministro-repuestos-inmovilizado-proveedor-siemens-mobility-slu-trenes-serie-3000",
       "source": "contratos",
@@ -297,22 +412,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-integral-1468-pasos-canceladoras",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2025-10/6012500294_ppt_signed.pdf",
       "firstSeenAt": "2026-08-05T07:48:11.952Z"
-    },
-    {
-      "id": "contratos:acuerdo-marco-suministro-repuestos-originales-fabricante-hubner-gmbh-co",
-      "source": "contratos",
-      "title": "Acuerdo marco para el suministro de repuestos originales del fabricante Hübner GMBH & Co. para el mantenimiento de los pasillos de intercomunicación y ventanas de los vehículos del material móvil de Metro de Madrid",
-      "summary": "Id licitación: 6012600285;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2450000.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Adjudicada",
-      "status": "Adjudicada",
-      "expediente": "6012600285",
-      "amount": 2450000,
-      "publishedAt": "2026-12-28",
-      "updatedAt": "2026-12-28T08:33:49+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-suministro-repuestos-originales-fabricante-hubner-gmbh-co",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600285_ppt.pdf",
-      "firstSeenAt": "2026-12-28T17:39:09.058Z"
     },
     {
       "id": "contratos:obras-dotacion-cobertura-radio-tetra-salidas-emergencia-metro-madrid",
@@ -707,23 +806,6 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-mantenimiento-integral-carretillas-elevadoras-apiladoras-0",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600310_pliego_de_prescripciones_tecnicas_signed.pdf",
       "firstSeenAt": "2026-12-04T08:16:08.896Z"
-    },
-    {
-      "id": "contratos:servicio-telematica-vehiculos-automoviles-metro-madrid-0",
-      "source": "contratos",
-      "title": "Servicio de telemática de vehículos automóviles de Metro de Madrid",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Pendiente de adjudicación",
-      "status": "Pendiente de adjudicación",
-      "expediente": "6012600248",
-      "publishedAt": "2026-12-22",
-      "updatedAt": "2026-12-22T11:34:35+02:00",
-      "deadline": "2026-10-21",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-telematica-vehiculos-automoviles-metro-madrid-0",
-      "firstSeenAt": "2026-09-18T11:06:38.633Z",
-      "summary": "Id licitación: 6012600248;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 271108.99 EUR;",
-      "amount": 271108.99,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-09/6012600248_ppt_signed.pdf"
     },
     {
       "id": "contratos:servicio-mantenimiento-integral-460-pupitres-control-peaje",
@@ -1583,22 +1665,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2022-09/6012200250_referencia_ppt_signed_1.pdf"
     },
     {
-      "id": "contratos:suministro-mantenimiento-licencias-modulos-software-ptv-visum-2027-2029",
-      "source": "contratos",
-      "title": "Suministro de mantenimiento de licencias y módulos del software PTV VISUM 2027-2029",
-      "summary": "Id licitación: 6012600176;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 29796.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Adjudicada",
-      "status": "Adjudicada",
-      "expediente": "6012600176",
-      "amount": 29796,
-      "publishedAt": "2026-12-10",
-      "updatedAt": "2026-12-10T10:01:09+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-mantenimiento-licencias-modulos-software-ptv-visum-2027-2029",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600176_pliego_de_prescripciones_tecnicas.pdf",
-      "firstSeenAt": "2026-12-10T23:56:56.726Z"
-    },
-    {
       "id": "contratos:servicio-reparacion-defectos-inspeccionrevision-reglamentaria-instalaciones-baja-0",
       "source": "contratos",
       "title": "Servicio de reparación defectos tras inspección/revisión reglamentaria en instalaciones de baja tensión para Metro de Madrid",
@@ -2447,22 +2513,6 @@
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2021-08/6012100233_referencia_al_ppt_signed_0.pdf"
     },
     {
-      "id": "contratos:suministro-sustitucion-nuevas-baterias-condensadoras-evaporadoras-equipos-aire",
-      "source": "contratos",
-      "title": "Suministro y sustitución de nuevas baterías condensadoras y evaporadoras en equipos de aire acondicionado de sala en material móvil de la serie 2000 CBTC que circula por la línea 1 de Metro de Madrid S.A.",
-      "summary": "Id licitación: 6012600277;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 2822400.00 EUR;",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Adjudicada",
-      "status": "Adjudicada",
-      "expediente": "6012600277",
-      "amount": 2822400,
-      "publishedAt": "2026-11-27",
-      "updatedAt": "2026-11-27T13:25:05+02:00",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-sustitucion-nuevas-baterias-condensadoras-evaporadoras-equipos-aire",
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/6012600277_pliego_de_prescripciones_tecnicas.pdf",
-      "firstSeenAt": "2026-11-27T17:23:51.233Z"
-    },
-    {
       "id": "contratos:obras-verificacion-conexion-ajuste-circuitos-via-atp-linea-9-metro-madrid-motivo-0",
       "source": "contratos",
       "title": "Obras para la verificación, conexión y ajuste de circuitos de vía y ATP de Línea 9 de Metro de Madrid con motivo de la retirada de las juntas inductivas con policlorobifenilos (PCB)",
@@ -2812,23 +2862,6 @@
       "summary": "Id licitación: 6012600192;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 440350.00 EUR;",
       "amount": 440350,
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-07/6012600192_pliego_de_prescripciones_tecnicas_signed.pdf"
-    },
-    {
-      "id": "contratos:servicio-poliza-seguro-responsabilidad-civil-administradores-directivos-rc-do-2027",
-      "source": "contratos",
-      "title": "Servicio de póliza del seguro de responsabilidad civil de administradores y directivos (RC D&O) 2027-2028",
-      "issuer": "Metro de Madrid, S.A.",
-      "publicationType": "Adjudicada",
-      "status": "Adjudicada",
-      "expediente": "6012600200",
-      "publishedAt": "2026-11-24",
-      "updatedAt": "2026-11-24T10:11:40+02:00",
-      "deadline": "2026-10-06",
-      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-poliza-seguro-responsabilidad-civil-administradores-directivos-rc-do-2027",
-      "firstSeenAt": "2026-08-05T08:03:18.389Z",
-      "summary": "Id licitación: 6012600200;Órgano de Contratación: Metro de Madrid, S.A.;Importe: 1236057.18 EUR;",
-      "amount": 1236057.18,
-      "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-07/6012600200_ppt_signed.pdf"
     },
     {
       "id": "contratos:suministro-frotadores-cola-milano-mantenimiento-pantografos-montados-serie-2000-0",
