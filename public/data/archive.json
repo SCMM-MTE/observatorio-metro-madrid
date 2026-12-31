@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T14:58:30.177Z",
+  "generatedAt": "2026-12-31T00:25:04.861Z",
   "coverage": {
-    "bocm": "2009-12-01 a 2026-12-28",
+    "bocm": "2009-12-01 a 2026-12-30",
     "contratos": "2017-02-02 a 2026-12-30",
     "empleo": "2016-10-31 a 2026-10-16"
   },
   "sources": {
     "bocm": {
-      "checkedAt": "2026-12-30T14:58:30.177Z",
+      "checkedAt": "2026-12-31T00:25:04.861Z",
       "ok": true,
       "partial": true,
-      "message": "Consulta parcial sin registros; 19 documento(s) omitido(s) temporalmente",
-      "recordsSeen": 0
+      "message": "12 registros relevantes comprobados; 9 documento(s) omitido(s) temporalmente",
+      "recordsSeen": 12
     },
     "contratos": {
-      "checkedAt": "2026-12-30T14:58:30.177Z",
+      "checkedAt": "2026-12-31T00:25:04.861Z",
       "ok": true,
       "partial": false,
       "message": "7 registros relevantes comprobados",
       "recordsSeen": 7
     },
     "empleo": {
-      "checkedAt": "2026-12-30T14:58:30.177Z",
+      "checkedAt": "2026-12-31T00:25:04.861Z",
       "ok": true,
       "partial": true,
       "message": "Cobertura mediante BOCM: 0 convocatoria(s) reciente(s) revisada(s); el portal directo protege el acceso automatizado",
@@ -144,6 +144,58 @@
       "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-catering-restauracion-metro-madrid-2",
       "pdfUrl": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/6012600347_ppt_signed_0.pdf",
       "firstSeenAt": "2026-12-30T14:58:30.177Z"
+    },
+    {
+      "id": "bocm:bocm-20261230-50",
+      "source": "bocm",
+      "title": "Formalización contrato– Anuncio de 18 de diciembre de 2026, de formalización del contrato titulado “Acuerdo marco para el suministro e instalación de equipamiento del sistema de megafonía en recintos de Metro de Madrid” (Expediente 6012500340) - (Contrato I00081-001)",
+      "summary": "Formalización contrato– Anuncio de 18 de diciembre de 2026, de formalización del contrato titulado “Acuerdo marco para el suministro e instalación de equipamiento del sistema de megafonía en recintos de Metro de Madrid” (Expediente 6012500340) - (Contrato I00081-001)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.bocm.es/bocm-20261230-50",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/30/BOCM-20261230-50.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/30/BOCM-20261230-50.xml?language=es",
+      "firstSeenAt": "2026-12-31T00:25:04.861Z"
+    },
+    {
+      "id": "bocm:bocm-20261230-51",
+      "source": "bocm",
+      "title": "Formalización contrato– Anuncio de 18 de diciembre de 2026, de formalización del contrato titulado “Servicio de mantenimiento de la plataforma EFFICIENT-IP para gestión del direccionamiento ip y servicios de red en Metro de Madrid”. (Expediente 6012600199) - (Contrato 7226000698)",
+      "summary": "Formalización contrato– Anuncio de 18 de diciembre de 2026, de formalización del contrato titulado “Servicio de mantenimiento de la plataforma EFFICIENT-IP para gestión del direccionamiento ip y servicios de red en Metro de Madrid”. (Expediente 6012600199) - (Contrato 7226000698)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.bocm.es/bocm-20261230-51",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/30/BOCM-20261230-51.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/30/BOCM-20261230-51.xml?language=es",
+      "firstSeenAt": "2026-12-31T00:25:04.861Z"
+    },
+    {
+      "id": "bocm:bocm-20261230-53",
+      "source": "bocm",
+      "title": "Adjudicación contrato– Anuncio de 24 de diciembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante Hübner Gmbh & Co., para el mantenimiento de los pasillos de intercomunicación y ventanas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600285)",
+      "summary": "Adjudicación contrato– Anuncio de 24 de diciembre de 2026, de adjudicación del contrato titulado “Acuerdo marco para el suministro de repuestos originales del fabricante Hübner Gmbh & Co., para el mantenimiento de los pasillos de intercomunicación y ventanas de los vehículos del material móvil de Metro de Madrid” (Expediente 6012600285)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Adjudicación contrato",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.bocm.es/bocm-20261230-53",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/30/BOCM-20261230-53.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/30/BOCM-20261230-53.xml?language=es",
+      "firstSeenAt": "2026-12-31T00:25:04.861Z"
+    },
+    {
+      "id": "bocm:bocm-20261230-52",
+      "source": "bocm",
+      "title": "Formalización contrato– Anuncio de 18 de diciembre de 2026, de formalización del contrato titulado “Suministro de repuestos del fabricante Siemens Rail para el mantenimiento del sistema de señalización ferroviaria”. (Expediente 6012600226)-(Contrato 4626000086)",
+      "summary": "Formalización contrato– Anuncio de 18 de diciembre de 2026, de formalización del contrato titulado “Suministro de repuestos del fabricante Siemens Rail para el mantenimiento del sistema de señalización ferroviaria”. (Expediente 6012600226)-(Contrato 4626000086)",
+      "issuer": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS · METRO DE MADRID, S. A.",
+      "publicationType": "Formalización contrato",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.bocm.es/bocm-20261230-52",
+      "pdfUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/30/BOCM-20261230-52.PDF",
+      "xmlUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/30/BOCM-20261230-52.xml?language=es",
+      "firstSeenAt": "2026-12-31T00:25:04.861Z"
     },
     {
       "id": "contratos:suministro-repuestos-inmovilizado-proveedor-siemens-mobility-slu-trenes-serie-3000",
